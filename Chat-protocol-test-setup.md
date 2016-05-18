@@ -2,16 +2,21 @@
 
 2. Build geth:
  ```
-$ git clone https://github.com/status-im/go-ethereum
-$ cd go-ethereum
-$ git checkout develop
-$ make geth
+ git clone https://github.com/status-im/go-ethereum
+ cd go-ethereum
+ git checkout develop
+ make geth
+```
+ Alternatively on Mac it can be done by
+ ```
+ brew tap ethereum/ethereum
+brew install ethereum --devel
 ```
 3. Connect to app geth console
  
  ```
-$ adb forward tcp:8545 tcp:8545
-$ build/bin/geth attach http://localhost:8545
+ adb forward tcp:8545 tcp:8545
+ build/bin/geth attach http://localhost:8545
 ```
 4. Inside console:
 
