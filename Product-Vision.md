@@ -45,7 +45,7 @@ To be defined
 **2** **OVERALL DESCRIPTION**
 =============================
 
-**2.1** **About Status**
+**2.1** **The world Status lives in.**
 ------------------------
 
 To be defined
@@ -62,7 +62,7 @@ describe your motivation for creating the Product.
 
 Source: [*http://status.im/*](http://status.im/)
 
-**2.2** **Problem Solved**
+**2.2** **Status' place in that world**
 --------------------------
 
 The idea is to create the mobile platform that will be used by
