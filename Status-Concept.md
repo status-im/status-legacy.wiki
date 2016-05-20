@@ -7,7 +7,7 @@
 This document is (will be) the result of a solution clarification
 sessions. The document aims to provide high-level functional and
 non-functional requirements description of the MVP version of the Status
-system.
+platform.
 
 **1.2** **Intended Audience**
 -----------------------------
