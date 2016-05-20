@@ -40,7 +40,7 @@ document.
 **1.3** **Overarching Scope**
 -------------------------
 
-Status is the first iteration of our vision of what the future will look like, with Ethereum as the foundation layer of society, in a world where Ethereum makes up the very fabric of society. Our goal is to make this a reality.
+Status is the first iteration of our vision of what the future will be, with Ethereum as the foundation layer of society, in a world where Ethereum makes up the very fabric of society. To integrate Ethereum into our daily lives, our goal is to make this a reality.
 
 **2** **OVERALL DESCRIPTION**
 =============================
