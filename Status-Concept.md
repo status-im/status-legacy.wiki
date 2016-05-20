@@ -37,10 +37,10 @@ document.
 -   To provide a written Proof of Concept as a product definition for
     > the verification of potential investors.
 
-**1.3** **Project Scope**
+**1.3** **Overarching Scope**
 -------------------------
 
-To be defined
+Status is the first iteration of our vision of what the future will look like, with Ethereum as the foundation layer of society, in a world where Ethereum makes up the very fabric of society. Our goal is to make this a reality.
 
 **2** **OVERALL DESCRIPTION**
 =============================
