@@ -1,1 +1,175 @@
-[Product Vision (Draft)](https://docs.google.com/document/d/1G041qqnK3EQIlV7dvX-bdghepCQLFVnoVdjahC8KFJ4/edit?usp=sharing)
+**1** **INTRODUCTION**
+======================
+
+**1.1** **Document Purpose**
+----------------------------
+
+This document is (will be) the result of a solution clarification
+sessions. The document aims to provide high-level functional and
+non-functional requirements description of the MVP version of the Status
+system.
+
+**1.2** **Intended Audience**
+-----------------------------
+
+This document is intended for:
+
+**Project Manager:** for scope and change management as well as risk
+management.
+
+**Development team:** as a reference for their proper understanding of
+the project goals and scope to ensure the correct implementation in code
+and architecture that fulfill the requirements provided in this
+document.
+
+**Internal stakeholders:**
+
+-   The description of the project is based on Product Owner
+    > answers/introduction and Project Manager/Business Analyst
+    > understanding of requirements.
+
+-   To understand how the system is supposed to function towards
+    > attaining the business value. Also to identity possible changes in
+    > the future and enhance the approach.
+
+**External stakeholders (investors, partners, etc):**
+
+-   To provide a written Proof of Concept as a product definition for
+    > the verification of potential investors.
+
+**1.3** **Project Scope**
+-------------------------
+
+To be defined
+
+**2** **OVERALL DESCRIPTION**
+=============================
+
+**2.1** **About Status**
+------------------------
+
+To be defined
+
+/// Question 1.
+
+World View?
+
+Tips: Please, describe the main idea of the project, how the future
+Product will bring the value and positive change? Also you could briefly
+describe your motivation for creating the Product.
+
+///
+
+Source: [*http://status.im/*](http://status.im/)
+
+**2.2** **Problem Solved**
+--------------------------
+
+The idea is to create the mobile platform that will be used by
+
+/// Question 2
+
+What is the Product's primary Target Audience?
+
+Tips: Please, describe which market or segment does the Product address
+and who are the target customers, end users of the Product?
+
+Please, list the exact mobile devices you would like to cover (for
+example: iPhone 6S+, Nexus 5, iPad mini 3, etc)
+
+Also, specify the geography of the application distribution (which
+markets are you targeting)
+
+///
+
+There are several goals that Product Owner wants to achieve with the
+help of this solution:
+
+1.  TBD
+
+2.  TBD
+
+/// Question 3
+
+Which business goals the Product will help to reach?
+
+Tips: Please, describe how is the Product going to benefit the your
+company?
+
+///
+
+/// Question 4
+
+Which customer needs will the product meet?
+
+Tips: Please, describe which problems should the Product solve or what
+benefit does it provide.
+
+///
+
+/// Question 5
+
+What product is it?
+
+Tips: Please, describe what makes the Product stand out.
+
+It can be presented as a list of unique advantages with brief
+description.
+
+///
+
+///Question 6
+
+Who are your main competitors?
+
+Tips: Please, list your main competitors. Also you could describe their
+strengths and weaknesses
+
+///
+
+/// Question 7
+
+How can you monetize your Product?
+
+Tips: Please, describe the options how the Product should generate
+revenues.
+
+///
+
+/// Question 8
+
+How do you plan to distribute the Product?
+
+Tips: Please, list the primary distribution channels, which you plan to
+use to deliver the Product to the market.
+
+///
+
+**2.3 Functional Overview**
+---------------------------
+
+### **2.3.1** **Key Functionalities**
+
+/// Question 9
+
+Please, list the key features to be available for users (or different
+types of users).
+
+Also, specify the administration features (if any)
+
+Note: You can define just a list and brief description of each feature.
+Details will be added later (after clarification call).
+
+///
+
+### **2.3.2** **3d-party Dependencies**
+
+/// Question 10
+
+Please, list the third party systems which will be used as a part of
+Status application and the 3d-party systems which Status app will be
+integrated with. Note: You can define just a list and brief description
+of each system (or provide the references to). Details will be added
+later (after clarification call).
+
+///
