@@ -51,31 +51,26 @@ Status is the first iteration of our vision of what the future will be, with Eth
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
 A world where the Internet of Things is prevalent in every facet of our lives and the border between the real world and digital world becomes blurred.
 
-Status is our first iteration of a vision of how we interact with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
-
-Status' first form is a hybrid instant messaging platform / DApp (distributed application) browser, it transcends the idea of social payments by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
+Ethereum offers objective truth, fair-use to any data or smart contract in it's network, it offers voluntary and permission-less participation. These are values we must adhere to.
 
 [*http://status.im/*](http://status.im/)
 
 **2.2** **Status' place in that world**
 --------------------------
 
-The idea is to create the mobile platform that will be used by
+Status is our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
 
-/// Question 2
+Status' first form is a hybrid instant messaging platform / DApp (distributed application) browser, it transcends the idea of social payments by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
 
-What is the Product's primary Target Audience?
+Who will use Status?
 
-Tips: Please, describe which market or segment does the Product address
-and who are the target customers, end users of the Product?
+Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
 
-Please, list the exact mobile devices you would like to cover (for
-example: iPhone 6S+, Nexus 5, iPad mini 3, etc)
+We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
-Also, specify the geography of the application distribution (which
-markets are you targeting)
+/// Which geographic targets we are targeting?
 
-///
+Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, our work must generally work regardless of where we are in the world. 
 
 There are several goals that Product Owner wants to achieve with the
 help of this solution:
