@@ -48,19 +48,14 @@ Status is the first iteration of our vision of what the future will be, with Eth
 **2.1** **The world Status lives in.**
 ------------------------
 
-To be defined
+With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
+A world where the Internet of Things is prevalent in every facet of our lives and the border between the real world and digital world becomes blurred.
 
-/// Question 1.
+Status is our first iteration of a vision of how we interact with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
 
-World View?
+Status' first form is a hybrid instant messaging platform / DApp (distributed application) browser, it transcends the idea of social payments by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
 
-Tips: Please, describe the main idea of the project, how the future
-Product will bring the value and positive change? Also you could briefly
-describe your motivation for creating the Product.
-
-///
-
-Source: [*http://status.im/*](http://status.im/)
+[*http://status.im/*](http://status.im/)
 
 **2.2** **Status' place in that world**
 --------------------------
