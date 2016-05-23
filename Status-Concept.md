@@ -64,7 +64,7 @@ Status' first form is a hybrid instant messaging platform / DApp (distributed ap
 
 Who will use Status?
 
-Our focus initially is on the Ethereum community and cryptocurrency community (Bitcoin, etc) at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
+Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
 
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
@@ -72,11 +72,12 @@ We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and An
 
 Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, our work must generally work regardless of where we are in the world. 
 
-What we hope to achieve with Status?
+There are several goals that Product Owner wants to achieve with the
+help of this solution:
 
-1.  Mass-user adoption (fun, easy instant messaging and dapp browsing)
+1.  TBD
 
-2.  Minimise the barrier of entry to cryptocurrencies (p2p exchange / fiat)
+2.  TBD
 
 /// Question 3
 
@@ -84,6 +85,8 @@ Which business goals the Product will help to reach?
 
 Tips: Please, describe how is the Product going to benefit the your
 company?
+
+///
 
 /// Question 4
 
@@ -108,18 +111,23 @@ description.
 ///Question 6
 
 Who are your main competitors?
+- https://mycelium.com/
+Pros: Well established, p2p exchange, 
+Cons: ugly interface
 
-Tips: Please, list your main competitors. Also you could describe their
-strengths and weaknesses
+- http://my-echo.com/
+Pros: Good marketing / promotion
+Cons: Uses Graphene, doesn't appear to be well-integrated with Ethereum.
 
-///
+- https://www.circle.com/
+Pros: Already Established, nice client and interface
+Cons: currently only Bitcoin and Only payments
 
 /// Question 7
 
 How can you monetize your Product?
 
-Tips: Please, describe the options how the Product should generate
-revenues.
+Status will monetise from default DApps, such as p2p fiat/crypto exchange.
 
 ///
 
