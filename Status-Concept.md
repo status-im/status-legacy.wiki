@@ -40,7 +40,21 @@ document.
 **1.3** **Overarching Scope**
 -------------------------
 
-Status is the first iteration of our vision of what the future will be, with Ethereum as the foundation layer of society, in a world where Ethereum makes up the very fabric of society. To integrate Ethereum into our daily lives, our goal is to make this a reality.
+History is replete with transformations enabled by new tools and infrastructure. The Roman casinos mayo be been built for the military, but the value was in facilitating commerce. Ben Franklin recognised the importance of a postal system in uniting a new nation.
+
+Ethereum represents an entirely new paradigm, and while it’s community is still rather small, in time it will restructure a the very fabric of our society. This importance cannot be understated, and the multi-billion dollar market that has emerged as a result of its innovation is a testament to adoption intent it has sparked amongst both Fortune 500 companies, and hobbyists alike.
+
+This comes at a time when trust in government is at an all time low (reference PEWS), corruption runs rampart through society, and a myriad of public scandals only begin to scratch the surface of such systemic problems (reference Panama Papers).
+
+But the block chain as an unalterable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into a world that embraces exciting new technology, stamps out corruption, and rids ourselves of the shackles of archaic systems stifling civil progress.
+
+Simply speaking, solutions to address these issues weren’t possible before. With Ethereum, we can create digital currency without a centralised institution controlling it’s supply, decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or archaic systems, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport.
+
+It is crucial to view the Ethereum Project as a whole from a very wide lens in order to truly grasp what Status’ aims to achieve.
+
+Status is the first iteration of our vision of what the future will be, with Ethereum as the foundation layer of society, in a world where Ethereum makes up the underlying system of societal activity.
+
+Reaching this future is not without its challenges, and with Status we tackle the problem of adoption by making Ethereum part of users daily lives and interactions.
 
 **2** **OVERALL DESCRIPTION**
 =============================
