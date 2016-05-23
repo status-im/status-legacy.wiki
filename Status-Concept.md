@@ -72,12 +72,11 @@ We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and An
 
 Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, our work must generally work regardless of where we are in the world. 
 
-There are several goals that Product Owner wants to achieve with the
-help of this solution:
+What we hope to achieve with Status?
 
-1.  TBD
+- Mass-user adoption (fun, easy instant messaging and dapp browsing)
 
-2.  TBD
+- Minimise the barrier of entry to cryptocurrencies (p2p exchange / fiat)
 
 /// Question 3
 
