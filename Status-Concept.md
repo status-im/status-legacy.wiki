@@ -90,25 +90,18 @@ Ten years from now, based on the current exponential trends in technology, the w
 
 With the promise of the blockchain, we can ensure this future is a bright one. Just imagine a world where centralized institutions weilding unchecked power over others become a thing of the past, and the failing of our own human nature are guarded against in a system that protects civil liberties while maintaining our freedom.
 
--   Try to envision a future:
-    > Where the lights, appliances, and every device can be controlled from a mobile device.
-    > Blah
-Where doors unlock themselves for both you, and your friends & family when you're expecting them.
-Where drones can deliver almost any goods available for sale in the world in a matter of hours.
-Where cars drive themsleves and can pick you up using your mobile, with zero chance of injury.
-Where currency and assets can be stored safely on the blockchain without blind trust in a corporation.
-Where indentity is self sovereign, and no longer dependent on a governing bureaucracy.
-Where voting in a democracy is provably fair.
-Where grandparents can know with certainty that the assets in their Wills will be distributed to their rightful recipient. Automatically.
-Where land rights can't be stripped away by the powerful.
-Where encrypted communication.
-Where transparency is a given, not a privilege.
-
-
-
-Where 
-
- Cars will drive themselves. Doors will unlock themsleves. 
+Try to envision a future:
+- Where the lights, appliances, and every device can be controlled from a mobile device.
+- Where doors unlock themselves for both you, and your friends & family when you're expecting them.
+- Where drones can deliver almost any goods available for sale in the world in a matter of hours.
+- Where cars drive themsleves and can pick you up using your mobile, with zero chance of injury.
+- Where currency and assets can be stored safely on the blockchain without blind trust in a corporation.
+- Where indentity is self sovereign, and no longer dependent on a governing bureaucracy.
+- Where voting in a democracy is provably fair.
+- Where grandparents can know with certainty that the assets in their Wills will be distributed to their rightful recipient. Automatically.
+- Where land rights can't be stripped away by the powerful.
+- Where encrypted communication.
+- Where transparency is a given, not a privilege.
 
 Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation. These are values we must adhere to.
 
