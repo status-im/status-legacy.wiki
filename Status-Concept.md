@@ -97,13 +97,16 @@ Status’ first form is a hybrid instant messaging platform and DApp (distribute
 Status’ Developer Program makes it easy for DApp developers to reach an audience without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
 
 
-**Who will use Status?**
+**2.2.1** **Who will use Status?**
+---------------------------
 
 Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
 
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
-**Which geographic targets we are targeting?**
+
+**2.2.2** **Which geographic targets we are targeting?**
+---------------------------
 
 Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, Status must generally work regardless of where we are in the world.
 
