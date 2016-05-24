@@ -90,7 +90,7 @@ Ten years from now, based on the current exponential trends in technology, the w
 
 With the promise of the blockchain, we can ensure this future is a bright one. Just imagine a world where centralized institutions weilding unchecked power over others become a thing of the past, and the failing of our own human nature are guarded against in a system that protects civil liberties while maintaining our freedom.
 
-Try to envision a future:
+-   Try to envision a future:
     > Where the lights, appliances, and every device can be controlled from a mobile device.
 Where doors unlock themselves for both you, and your friends & family when you're expecting them.
 Where drones can deliver almost any goods available for sale in the world in a matter of hours.
