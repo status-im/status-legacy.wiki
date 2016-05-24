@@ -77,6 +77,7 @@ Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.e
 Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
 **2.1.2** **The world Status lives in.**
+------------------------
 
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
 
