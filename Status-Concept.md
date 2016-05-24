@@ -92,6 +92,7 @@ With the promise of the blockchain, we can ensure this future is a bright one. J
 
 -   Try to envision a future:
     > Where the lights, appliances, and every device can be controlled from a mobile device.
+    > Blah
 Where doors unlock themselves for both you, and your friends & family when you're expecting them.
 Where drones can deliver almost any goods available for sale in the world in a matter of hours.
 Where cars drive themsleves and can pick you up using your mobile, with zero chance of injury.
