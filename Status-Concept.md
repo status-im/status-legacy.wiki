@@ -102,9 +102,7 @@ In more layman terms Status, is not unlike messaging apps everyone is already fa
 
 Status’ Developer Program makes it easy for DApp developers to be listed in our DApp Browser, and to reach our customer-base without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
 
-Status comes preinstalled with default DApps we have developed, and will become rich with DApps over time as more Developer's integrate with our platform. 
-
-These are a wallet to store your currency, and a peer-to-peer Exchange to trade currency.
+Status comes preinstalled with default DApps we have developed, and will become rich with DApps over time as more Developer's integrate with our platform. These are a wallet to store your currency, and a peer-to-peer Exchange to trade currency.
 
 It is worth noting Status bears some resemblence to the Chinese messaging giant [WeChat](http://a16z.com/2015/08/06/wechat-china-mobile-first/), which is integrated into the daily lives of over 700 million users.
 
@@ -201,10 +199,15 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 **2.3.1** **Key Functionalities**
 ---------------------------
 
+The key features of Status are as follows:
+
 **Social Messaging and Payments**
 - Message friends and family
 - Seamlessly send currency from within chats
 - Sign and execute smart contracts from within chats
+
+**KYC / Identity**
+- Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new finacial related DApp.
 
 **P2P / Crypto Exchange (Default DApp)**
 - Transfer between Fiat and Cryptocurrency using the P2P exchange marketplace
@@ -213,10 +216,6 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 
 **Wallet (Default DApp)** 
 - Store currency in many different crytocurrencies safely and securely
-
-**KYC / Identity**
-- Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new finacial related DApp.
-
 
 ### **2.3.2** **3rd-Party Dependencies**
 
