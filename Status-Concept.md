@@ -40,7 +40,7 @@ document.
 **1.3** **Overarching Scope**
 -------------------------
 
-History is replete with transformations enabled by new tools and infrastructure. The Roman casinos mayo be been built for the military, but the value was in facilitating commerce. Ben Franklin recognised the importance of a postal system in uniting a new nation.
+History is replete with transformations enabled by new tools and infrastructure. The Roman casinos may have been built for the military, but the value was in facilitating commerce. Ben Franklin recognised the importance of a postal system in uniting a new nation.
 
 Ethereum represents an entirely new paradigm, and while it’s community is still rather small, in time it will restructure a the very fabric of our society. This importance cannot be understated, nor the potential social consequences. The resulting multi-billion dollar market has emerged in just a few short years serves as a testament to adoption intent, and excitement that has been fostered amongst both Fortune 500 companies, and hobbyists alike.
 
