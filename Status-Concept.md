@@ -201,20 +201,20 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 **2.3.1** **Key Functionalities**
 ---------------------------
 
-** Social Messaging and Payments **
+**Social Messaging and Payments**
 - Message friends and family
 - Seamlessly send currency from within chats
 - Sign and execute smart contracts from within chats
 
-** P2P / Crypto Exchange (Default DApp) **
+**P2P / Crypto Exchange (Default DApp)**
 - Transfer between Fiat and Cryptocurrency using the P2P exchange marketplace
 - Find local sellers to transfer from Cash to Cyptocurrency
 - See reviews/trust ratings of anyone you trade with
 
-** Wallet (Default DApp) ** 
+**Wallet (Default DApp)** 
 - Store currency in many different crytocurrencies safely and securely
 
-** KYC / Identity **
+**KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new finacial related DApp.
 
 
