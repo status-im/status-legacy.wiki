@@ -74,7 +74,7 @@ IoT - Internet of Things describes the network of physical objects with the abil
 
 Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/) on Ethereum’s blog.
 
-Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553)
+Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
 **2.1.2** **The world Status lives in.**
 
