@@ -76,7 +76,7 @@ Autonomous Entities and DApps - please refer to [Vitalki’s Post](https://blog.
 
 Current Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
-DApp Browser - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. From a layman perspective, one could view this functionality as a type of App Store (like Google Play) which provides the end user with a way of discovering exciting new DApps.
+DApp Browser - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. A layman could view this functionality as a type of App Store which provides the end user with a way of discovering decentralized Apps (DApps). From a developer perstive however, it is a browser, not a store. One can draw some parallels to using [Web Browsers](https://en.wikipedia.org/wiki/History_of_the_web_browser) in the early 90's before a large number of Websites were available to be accessed (similar to Ethereum today), contrasted with present day Chrome which has both a browser and an extensions browser (branded ['Chrome Web Store'](https://chrome.google.com/webstore/category/extensions), similar to Ethereum in a few years from now.
 
 **2.1.2** **The World Status lives in.**
 ---------------------------
@@ -92,15 +92,21 @@ Ethereum offers objective truth, fair-use to any data or smart contract in it’
 **2.2.1** **Status’ place in that world**
 ---------------------------
 
-Status is our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
+Status is an open source project, and our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones. 
 
-Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser. It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts. It is an open source project.
+Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser. 
+
+It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
 
 In more layman terms Status, is not unlike messaging apps everyone is already familiar with (think WhatsApp and Facebook Messenger), but will allow users to do other interesting things directly from within the app (like payments to friends, exchanging currency, paying bills), as well as discovering and exploring other DApps that use the Ethereum Blockchain.
 
-The closest product to Status is likely the [Chinese messaging giant WeChat](http://a16z.com/2015/08/06/wechat-china-mobile-first/), which is integrated into the daily lives of over 700 million users.
-
 Status’ Developer Program makes it easy for DApp developers to be listed in our DApp Browser, and to reach our customer-base without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
+
+Status comes preinstalled with default DApps we have developed, and will become rich with DApps over time as more Developer's integrate with our platform. 
+
+These are a wallet to store your currency, and a peer-to-peer Exchange to trade currency.
+
+It is worth noting Status bears some resemblence to the Chinese messaging giant [WeChat](http://a16z.com/2015/08/06/wechat-china-mobile-first/), which is integrated into the daily lives of over 700 million users.
 
 **2.2.2** **Who will use Status?**
 ---------------------------
@@ -196,14 +202,21 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 ---------------------------
 
 ** Social Messaging and Payments **
+- Message friends and family
+- Seamlessly send currency from within chats
+- Sign and execute smart contracts from within chats
 
-** P2P / Crypto Exchange **
+** P2P / Crypto Exchange (Default DApp) **
+- Transfer between Fiat and Cryptocurrency using the P2P exchange marketplace
+- Find local sellers to transfer from Cash to Cyptocurrency
+- See reviews/trust ratings of anyone you trade with
+
+** Wallet (Default DApp) ** 
+- Store currency in many different crytocurrencies safely and securely
 
 ** KYC / Identity **
+- Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new finacial related DApp.
 
-**Platform**
-
-**Default DApps**
 
 ### **2.3.2** **3rd-Party Dependencies**
 
