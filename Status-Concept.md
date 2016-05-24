@@ -63,7 +63,7 @@ This will address two of the major problems that has plagued the blockchain towa
 =============================
 
 **2.1.1** **Key concepts.**
-————————————
+---------------------------
 
 In addition to understanding the basics of the Blockchain as a technology, one needs to grasp some of the key concepts that encompass Status’ use cases. Plenty of literature exists to explain each of the follow concepts in greater detail, and the below is an oversimplification.
 
@@ -77,7 +77,7 @@ Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.e
 Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
 **2.1.2** **The world Status lives in.**
-————————————
+---------------------------
 
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
 
@@ -88,7 +88,7 @@ Ethereum offers objective truth, fair-use to any data or smart contract in it’
 [*http://status.im/*](http://status.im/)
 
 **2.2** **Status’ place in that world**
-—————————————
+---------------------------
 
 Status is our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
 
