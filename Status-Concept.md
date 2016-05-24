@@ -72,9 +72,11 @@ Smart contracts - a piece of code which automates the ‘if this happens then do
 IoT - Internet of Things describes the network of physical objects with the ability to transfer data over a network without requiring human-to-human or human-to-computer interaction. In other words, this is the concept of basically connecting any device with an on and off switch to the Internet. As an industry IoT is growing dramatically,
 [Cisco’s Forecasters](https://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoE_Economy.pdf) put this in the tens of trillions come 2022.
 
-Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/) on Ethereum’s blog.
+Autonomous Entities and DApps - please refer to [Vitalki’s Post](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/) on Ethereum’s blog.
 
-Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
+Current Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
+
+DApp Browser - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. From a layman perspective, one could view this functionality as a type of App Store (like Google Play) which provides the end user with a way of discovering exciting new DApps.
 
 **2.1.2** **The World Status lives in.**
 ---------------------------
@@ -92,10 +94,13 @@ Ethereum offers objective truth, fair-use to any data or smart contract in it’
 
 Status is our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
 
-Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser. It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
+Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser. It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts. It is an open source project.
 
-Status’ Developer Program makes it easy for DApp developers to reach an audience without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
+In more layman terms Status, is not unlike messaging apps everyone is already familiar with (think WhatsApp and Facebook Messenger), but will allow users to do other interesting things directly from within the app (like payments to friends, exchanging currency, paying bills), as well as discovering and exploring other DApps that use the Ethereum Blockchain.
 
+The closest product to Status is likely the [Chinese messaging giant WeChat](http://a16z.com/2015/08/06/wechat-china-mobile-first/), which is integrated into the daily lives of over 700 million users.
+
+Status’ Developer Program makes it easy for DApp developers to be listed in our DApp Browser, and to reach our customer-base without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
 
 **2.2.2** **Who will use Status?**
 ---------------------------
@@ -103,7 +108,6 @@ Status’ Developer Program makes it easy for DApp developers to reach an audien
 Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
 
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
-
 
 **2.2.3** **Which geographic targets we are targeting?**
 ---------------------------
@@ -117,7 +121,7 @@ Because Ethereum can be viewed as a new nation unbound by physical borders where
 
 - Mass-user adoption through a fun, easy instant messaging and app browsing.
 
-**2.2.5** **Which customer needs will the product meet?**
+**2.2.6** **Which customer needs will the product meet?**
 ---------------------------
 **For End Users:**
 
@@ -140,65 +144,68 @@ Developers want to focus on building great products (DApps). Instead they are fo
 
 - Advertising, marketing and user acquisition. Status removes the headache of acquisition, and let real customers determine the popularity of your DApp based on its merit, not ability to advertise.
 
-**2.2.6** **What is the product?**
-
-
-Tips: Please, describe what makes the Product stand out.
-
-It can be presented as a list of unique advantages with brief
-description.
-
-
-**2.2.7** **Who are our main comeptitors?**
+**2.2.7** **Who are our Main Competitors?**
 ---------------------------
 
-Who are your main competitors?
-- https://mycelium.com/
+- [Mycelium](https://mycelium.com/)
 Pros: Well established, p2p exchange,
-Cons: ugly interface
+Cons: Ugly Interface
 
-- http://my-echo.com/
+- [Circle](https://www.circle.com/)
+Pros: Already Established, nice client and interface. Simple core feature-set on the marketing side.
+Cons: Currently only Bitcoin and Only payments
+
+- [Echo](http://my-echo.com/)
 Pros: Good marketing / promotion
 Cons: Uses Graphene, doesn’t appear to be well-integrated with Ethereum.
 
-- https://www.circle.com/
-Pros: Already Established, nice client and interface
-Cons: currently only Bitcoin and Only payments
+- [Coinbase](https://www.coinbase.com/) - Not a direct competitor but the most established and highly valued company within the Bitcoin space.
+
+- [Xapo](https://xapo.com/)
 
 **2.2.8** **How can you monetise your Product?**
 ---------------------------
 
-Status will monetise from default DApps, such as p2p fiat/crypto exchange.
+Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 
-
-**2.2.9** **How can you monetise your Product?**
+**2.2.9** **How do you plan to distribute the Product?**
 ---------------------------
 
-How do you plan to distribute the Product?
+**Paid User Acquisiton**
+- Initially we will focus on attracting users already interested in cryptocurrencies. Closely monitor cost / loyal user and buy media across FB Ads, Cointraffic, Adwords, DSPs etc
+- AB different landing pages, email sequences, notification sequences etc to lower CPI
 
-Tips: Please, list the primary distribution channels, which you plan to
-use to deliver the Product to the market.
+**Referral Program**
+- Offer a financial incentive for users who refer friends to the app and meet certain activation/KYC requirements.
 
-///
+**Community Building**
+- We will host events/ sponsor events and meet ups to develop a stronger presence in the community offering free drinks etc
+- A Slack / Sub-reddit will be created with an active moderator.
+- Twitter and FB page with queued content using Buffer.
+
+** Developer Contests **
+- A subset of this community building will be hosting [a contest](http://gtec.berlin/blockchaincontest/) for creating a DApp and give out cash prizes. Developer' must product an open source product and willing to integrate with Status.
+
+**Media Presence**
+- We will bring on a videographer and release a series of videos explaining our vision, once the marketing messaging is clearly defined. These videos can be promoted using Youtube Ads.
+- Use Medium or similar and drip feed content and blog posts to build following.
 
 **2.3 Functional Overview**
 =============================
+**2.3.1** **Key Functionalities**
+---------------------------
 
-### **2.3.1** **Key Functionalities**
+** Social Messaging and Payments **
 
-/// Question 9
+** P2P / Crypto Exchange **
 
-Please, list the key features to be available for users (or different
-types of users).
+** KYC / Identity **
 
-Also, specify the administration features (if any)
+**Platform**
 
-Note: You can define just a list and brief description of each feature.
-Details will be added later (after clarification call).
+**Default DApps**
 
-///
-
-### **2.3.2** **3d-party Dependencies**
+### **2.3.2** **3rd-Party Dependencies**
 
 /// Question 10
 
