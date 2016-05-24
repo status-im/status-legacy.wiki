@@ -40,7 +40,7 @@ document.
 **1.3** **Overarching Scope**
 -------------------------
 
-History is replete with transformations enabled by new tools and infrastructure. The Roman casinos may have been built for the military, but the value was in facilitating commerce. Ben Franklin recognised the importance of a postal system in uniting a new nation.
+History is replete with transformations enabled by new technology that changed the very underpinnings of societal infrastructure. It was the innovation of the Printing Press that spread literature to the masses for the first time in an efficient, durable way, shoving Europe headlong into the original information age, the Renaissance. It was the steam engine that powered the factories, trains and ships that drove the Industrial Revolution. And it was of course the Internet that revolutionized human communicate.
 
 Ethereum represents an entirely new paradigm, and while it’s community is still rather small, in time it will restructure the very fabric of our society. This importance cannot be understated, nor the potential social consequences. The resulting multi-billion dollar market has emerged in just a few short years serves as a testament to adoption intent, and excitement that has been fostered amongst both Fortune 500 companies, and individuals alike.
 
@@ -48,7 +48,9 @@ Ethereum comes at a time when trust in government is at a [sixty year low](http:
 
 Thankfully, the blockchain as immutable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
 
-Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can not only create digital currency without a centralised institution controlling it’s supply, but also decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
+Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can not only create digital currency without a centralised institution controlling it's supply, but also decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. 
+
+The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
 
 It is crucial to view the Ethereum Project as a whole from a very wide lens in order to truly grasp what Status’ aims to achieve. Status is the first iteration of our vision of what the future will be; Ethereum as the foundation layer of society, in a world where Ethereum makes up the underlying system of societal activity.
 
@@ -77,12 +79,35 @@ In addition to understanding the basics of the Blockchain as a technology, one n
 
 *DApp Browser* - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. A layman could view this functionality as a type of App Store which provides the end user with a way of discovering decentralized Apps (DApps). From a developer perspective however, it is a browser, not a store. One can draw some parallels to using [Web Browsers](https://en.wikipedia.org/wiki/History_of_the_web_browser) in the early 90's before a large number of Websites were available to be accessed (similar to Ethereum today), contrasted with present day Chrome which has both a browser and an extensions browser (branded ['Chrome Web Store'](https://chrome.google.com/webstore/category/extensions), similar to Ethereum in a few years from now.
 
+*Trustless*
+
 **2.1.2** **The World Status lives in.**
 ---------------------------
 
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
 
-A world where the Internet of Things is prevalent in every facet of our lives and the border between the real world and digital world becomes blurred.
+Ten years from now, based on the current exponential trends in technology, the world will evolve into a much different place. This will be a world where the Internet of Things is prevalent in every facet of our lives, and the border between the real world and digital world becomes blurred.
+
+With the promise of the blockchain, we can ensure this future is a bright one. Just imagine a world where centralized institutions weilding unchecked power over others become a thing of the past, and the failing of our own human nature are guarded against in a system that protects civil liberties while maintaining our freedom.
+
+Try to envision a future:
+- Where the lights, appliances, and every device can be controlled from a mobile device.
+- Where doors unlock themselves for both you, and your friends & family when you're expecting them.
+- Where drones can deliver almost any goods available for sale in the world in a matter of hours.
+- Where cars drive themsleves and can pick you up using your mobile, with zero chance of injury.
+- Where currency and assets can be stored safely on the blockchain without blind trust in a corporation.
+- Where indentity is self sovereign, and no longer dependent on a governing bureaucracy.
+- Where voting in a democracy is provably fair.
+- Where grandparents can know with certainty that the assets in their Wills will be distributed to their rightful recipient. Automatically.
+- Where land rights can't be stripped away by the powerful.
+- Where privacy ...
+- Where transparency is a given, not a privilege.
+
+
+
+Where 
+
+ Cars will drive themselves. Doors will unlock themsleves. 
 
 Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation. These are values we must adhere to.
 
