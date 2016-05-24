@@ -87,7 +87,7 @@ Ethereum offers objective truth, fair-use to any data or smart contract in it’
 
 [*http://status.im/*](http://status.im/)
 
-**2.2** **Status’ place in that world**
+**2.2.1** **Status’ place in that world**
 ---------------------------
 
 Status is our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
@@ -97,7 +97,7 @@ Status’ first form is a hybrid instant messaging platform and DApp (distribute
 Status’ Developer Program makes it easy for DApp developers to reach an audience without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
 
 
-**2.2.1** **Who will use Status?**
+**2.2.2** **Who will use Status?**
 ---------------------------
 
 Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
@@ -105,20 +105,21 @@ Our focus initially is on the Ethereum community and cryptocurrency community at
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
 
-**2.2.2** **Which geographic targets we are targeting?**
+**2.2.3** **Which geographic targets we are targeting?**
 ---------------------------
 
 Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, Status must generally work regardless of where we are in the world.
 
-**What we hope to achieve with Status?**
+**2.2.4** **What we hope to achieve with Status?**
+---------------------------
 
 - Minimise the barrier of entry to cryptocurrencies.
 
 - Mass-user adoption through a fun, easy instant messaging and app browsing.
 
-**Which customer needs will the product meet?**
-
-End Users:
+**2.2.5** **Which customer needs will the product meet?**
+---------------------------
+**For End Users:**
 
 - The majority of existing applications that use the Block chain are severely lacking in terms of design. Status will create a beautiful user experience.
 
@@ -131,15 +132,16 @@ End Users:
 - Current methods for sending money to friends and family has unnecessary fees, takes time, and is restricted by borders. Status makes this process free, instant and seamless by facilitating social payments directly from chat.
 There are some successful companies already tackling this problem (see [Venmo](http://time.com/3632048/you-asked-what-is-venmo/)), but are generally focused on a single market with its flexibility restricted by old systems.
 
-Developers:
+**For Developers:**
 
-Developers want to focus on building great products (DApps). Not worry about:
+Developers want to focus on building great products (DApps). Instead they are forced to also worry about:
 
 - Government mandated requirements for KYC. ‘Status ID’ removes that hassle entirely by handling this on their behalf.
 
 - Advertising, marketing and user acquisition. Status removes the headache of acquisition, and let real customers determine the popularity of your DApp based on its merit, not ability to advertise.
 
-**What is the product?**
+**2.2.5** **What is the product?**
+
 
 Tips: Please, describe what makes the Product stand out.
 
