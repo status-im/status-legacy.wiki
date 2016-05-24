@@ -44,7 +44,7 @@ History is replete with transformations enabled by new tools and infrastructure.
 
 Ethereum represents an entirely new paradigm, and while it’s community is still rather small, in time it will restructure a the very fabric of our society. This importance cannot be understated, nor the potential social consequences. The resulting multi-billion dollar market has emerged in just a few short years serves as a testament to adoption intent, and excitement that has been fostered amongst both Fortune 500 companies, and hobbyists alike.
 
-Ethereum comes at a time when trust in government is at a [sixty year low](http://www.people-press.org/2014/11/13/public-trust-in-government/). Corruption runs rampart [through society](https://www.iaca.int/images/news/2016/Corruption_Perceptions_Index_2015_report.pdf), and a myriad of [public scandals](http://www.nytimes.com/2016/04/04/us/politics/leaked-documents-offshore-accounts-putin.html) only begin to scratch the surface of the systemic problems we face as a species. Naturally, these public outings only serve to villainize the individuals involved, but seldom shed light upon the failures in our systems to protect against the shortcomings of human behaviour.
+Ethereum comes at a time when trust in government is at a [sixty year low](http://www.people-press.org/2014/11/13/public-trust-in-government/). Corruption runs rampart [through society](https://www.iaca.int/images/news/2016/Corruption_Perceptions_Index_2015_report.pdf), and a myriad of [public scandals](http://www.nytimes.com/2016/04/04/us/politics/leaked-documents-offshore-accounts-putin.html) only begin to scratch the surface of the systemic problems we face as a species. Naturally, these public outings only serve to villainies the individuals involved, but seldom shed light upon the failures in our systems to protect against the shortcomings of human behaviour.
 
 Thankfully, the block chain as an unalterable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
 
@@ -55,7 +55,7 @@ It is crucial to view the Ethereum Project as a whole from a very wide lens in o
 Such ambitious projects are never without their challenges. It would be naive to think otherwise.
 Thankfully there are already a growing number of highly talented teams exploring Ethereum’s capabilities, and each working on the separate components to actualise these zealous ideals, and in most cases using completely open source licenses.
 
-Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users' daily lives and interactions.
+Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users’ daily lives and interactions.
 
 This will address two of the major problems that has plagued the blockchain towards mass adoption; usability and distribution. Status will ultimately evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use. For a first release, our focus rests upon engaging the existing community with a compelling product that embraces this over-arching ideology.
 
@@ -63,11 +63,11 @@ This will address two of the major problems that has plagued the blockchain towa
 =============================
 
 **2.1.1** **Key concepts.**
-------------------------
+————————————
 
 In addition to understanding the basics of the Blockchain as a technology, one needs to grasp some of the key concepts that encompass Status’ use cases. Plenty of literature exists to explain each of the follow concepts in greater detail, and the below is an oversimplification.
 
-Smart contracts - a piece of code which automates the 'if this happens then do that' part of traditional contracts. Computer code behaves in clear, concise ways, and eliminates the linguistic nuances of human languages. Smart contracts are better than traditional contracts, as there are less potential points of contention, distributed, transparent, unalterable, and can be executed in near-real time.
+Smart contracts - a piece of code which automates the ‘if this happens then do that’ part of traditional contracts. Computer code behaves in clear, concise ways, and eliminates the linguistic nuances of human languages. Smart contracts are better than traditional contracts, as there are less potential points of contention, distributed, transparent, unalterable, and can be executed in near-real time.
 
 IoT - Internet of Things describes the network of physical objects with the ability to transfer data over a network without requiring human-to-human or human-to-computer interaction. In other words, this is the concept of basically connecting any device with an on and off switch to the Internet. As an industry IoT is growing dramatically,
 [Cisco’s Forecasters](https://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoE_Economy.pdf) put this in the tens of trillions come 2022.
@@ -77,60 +77,66 @@ Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.e
 Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
 **2.1.2** **The world Status lives in.**
-------------------------
+————————————
 
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
 
 A world where the Internet of Things is prevalent in every facet of our lives and the border between the real world and digital world becomes blurred.
 
-Ethereum offers objective truth, fair-use to any data or smart contract in it's network, it offers voluntary and permission-less participation. These are values we must adhere to.
+Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation. These are values we must adhere to.
 
 [*http://status.im/*](http://status.im/)
 
-**2.2** **Status' place in that world**
---------------------------
+**2.2** **Status’ place in that world**
+—————————————
 
 Status is our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones.
 
-Status' first form is a hybrid instant messaging platform / DApp (distributed application) browser, it transcends the idea of social payments by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
+Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser. It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
 
-Who will use Status?
+Status’ Developer Program makes it easy for DApp developers to reach an audience without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
+
+
+**Who will use Status?**
 
 Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
 
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
-/// Which geographic targets we are targeting?
+**Which geographic targets we are targeting?**
 
-Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, our work must generally work regardless of where we are in the world.
+Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, Status must generally work regardless of where we are in the world.
 
-What we hope to achieve with Status?
+**What we hope to achieve with Status?**
 
-- Mass-user adoption (fun, easy instant messaging and dapp browsing)
+- Minimise the barrier of entry to cryptocurrencies.
 
-- Minimise the barrier of entry to cryptocurrencies (p2p exchange / fiat)
+- Mass-user adoption through a fun, easy instant messaging and app browsing.
 
-/// Question 3
+**Which customer needs will the product meet?**
 
-Which business goals the Product will help to reach?
+End Users:
 
-Tips: Please, describe how is the Product going to benefit the your
-company?
+- The majority of existing applications that use the Block chain are severely lacking in terms of design. Status will create a beautiful user experience.
 
-///
+- A great number of potential customers want to use cryptocurrencies, but the process of acquiring tokens is too confusing and cumbersome. Status will minimise the barrier of entry with our P2P exchange feature.
 
-/// Question 4
+- Know-Your-Customer (KYC) requirements are tiresome and repetitive. Status will simplify the process, and upon verifying your identity any DApp you use will not prompt you again.
 
-Which customer needs will the product meet?
+- Users worry about the privacy of their communication, and while many other messaging applications have adopted End-to-End Encryption (see [WhatsApp](https://www.whatsapp.com/faq/en/general/28030015)), very few are fully open source.
 
-Tips: Please, describe which problems should the Product solve or what
-benefit does it provide.
+- Current methods for sending money to friends and family has unnecessary fees, takes time, and is restricted by borders. Status makes this process free, instant and seamless by facilitating social payments directly from chat.
+There are some successful companies already tackling this problem (see [Venmo](http://time.com/3632048/you-asked-what-is-venmo/)), but are generally focused on a single market with its flexibility restricted by old systems.
 
-///
+Developers:
 
-/// Question 5
+Developers want to focus on building great products (DApps). Not worry about:
 
-What product is it?
+- Government mandated requirements for KYC. ‘Status ID’ removes that hassle entirely by handling this on their behalf.
+
+- Advertising, marketing and user acquisition. Status removes the headache of acquisition, and let real customers determine the popularity of your DApp based on its merit, not ability to advertise.
+
+**What is the product?**
 
 Tips: Please, describe what makes the Product stand out.
 
@@ -148,7 +154,7 @@ Cons: ugly interface
 
 - http://my-echo.com/
 Pros: Good marketing / promotion
-Cons: Uses Graphene, doesn't appear to be well-integrated with Ethereum.
+Cons: Uses Graphene, doesn’t appear to be well-integrated with Ethereum.
 
 - https://www.circle.com/
 Pros: Already Established, nice client and interface
@@ -156,7 +162,7 @@ Cons: currently only Bitcoin and Only payments
 
 /// Question 7
 
-How can you monetize your Product?
+How can you monetise your Product?
 
 Status will monetise from default DApps, such as p2p fiat/crypto exchange.
 
@@ -172,7 +178,7 @@ use to deliver the Product to the market.
 ///
 
 **2.3 Functional Overview**
----------------------------
+—————————————
 
 ### **2.3.1** **Key Functionalities**
 
