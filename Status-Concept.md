@@ -48,16 +48,15 @@ Ethereum comes at a time when trust in government is at a [sixty year low](http:
 
 Thankfully, the blockchain as immutable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
 
-Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can create digital currency without a centralised institution controlling it’s supply, decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
+Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can not only create digital currency without a centralised institution controlling it’s supply, but also decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
 
 It is crucial to view the Ethereum Project as a whole from a very wide lens in order to truly grasp what Status’ aims to achieve. Status is the first iteration of our vision of what the future will be; Ethereum as the foundation layer of society, in a world where Ethereum makes up the underlying system of societal activity.
 
 Such ambitious projects are never without their challenges. It would be naive to think otherwise.
 Thankfully there are already a growing number of highly talented teams exploring Ethereum’s capabilities, and each working on the separate components to actualise these zealous ideals, and in most cases using completely open source licenses.
 
-Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users’ daily lives and interactions.
+Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users’ lives and daily interactions.
 
-This will address two of the major problems that has plagued the blockchain towards mass adoption; usability and distribution. Status will ultimately evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use. For a first release, our focus rests upon engaging the existing community with a compelling product that embraces this over-arching ideology.
 
 **2** **OVERALL DESCRIPTION**
 =============================
@@ -67,16 +66,16 @@ This will address two of the major problems that has plagued the blockchain towa
 
 In addition to understanding the basics of the Blockchain as a technology, one needs to grasp some of the key concepts that encompass Status’ use cases. Plenty of literature exists to explain each of the follow concepts in greater detail, and the below is an oversimplification.
 
-Smart contracts - a piece of code which automates the ‘if this happens then do that’ part of traditional contracts. Computer code behaves in clear, concise ways, and eliminates the linguistic nuances of human languages. Smart contracts are better than traditional contracts, as there are less potential points of contention, distributed, transparent, unalterable, and can be executed in near-real time.
+*Smart contracts* - a piece of code which automates the ‘if this happens then do that’ part of traditional contracts. Computer code behaves in clear, concise ways, and eliminates the linguistic nuances of human languages. Smart contracts are better than traditional contracts, as there are less potential points of contention, distributed, transparent, unalterable, and can be executed in near-real time.
 
-IoT - Internet of Things describes the network of physical objects with the ability to transfer data over a network without requiring human-to-human or human-to-computer interaction. In other words, this is the concept of basically connecting any device with an on and off switch to the Internet. As an industry IoT is growing dramatically,
+*IoT* - Internet of Things describes the network of physical objects with the ability to transfer data over a network without requiring human-to-human or human-to-computer interaction. In other words, this is the concept of basically connecting any device with an on and off switch to the Internet. As an industry IoT is growing dramatically,
 [Cisco’s Forecasters](https://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoE_Economy.pdf) put this in the tens of trillions come 2022.
 
-Autonomous Entities and DApps - please refer to [Vitalki’s Post](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/) on Ethereum’s blog.
+*Autonomous Entities and DApps* - please refer to [Vitalik’s Post](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/) on Ethereum’s blog.
 
-Current Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
+*Current Ethereum Use Cases* - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
-DApp Browser - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. A layman could view this functionality as a type of App Store which provides the end user with a way of discovering decentralized Apps (DApps). From a developer perstive however, it is a browser, not a store. One can draw some parallels to using [Web Browsers](https://en.wikipedia.org/wiki/History_of_the_web_browser) in the early 90's before a large number of Websites were available to be accessed (similar to Ethereum today), contrasted with present day Chrome which has both a browser and an extensions browser (branded ['Chrome Web Store'](https://chrome.google.com/webstore/category/extensions), similar to Ethereum in a few years from now.
+*DApp Browser* - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. A layman could view this functionality as a type of App Store which provides the end user with a way of discovering decentralized Apps (DApps). From a developer perspective however, it is a browser, not a store. One can draw some parallels to using [Web Browsers](https://en.wikipedia.org/wiki/History_of_the_web_browser) in the early 90's before a large number of Websites were available to be accessed (similar to Ethereum today), contrasted with present day Chrome which has both a browser and an extensions browser (branded ['Chrome Web Store'](https://chrome.google.com/webstore/category/extensions), similar to Ethereum in a few years from now.
 
 **2.1.2** **The World Status lives in.**
 ---------------------------
