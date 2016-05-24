@@ -120,9 +120,10 @@ Because Ethereum can be viewed as a new nation unbound by physical borders where
 **2.2.4** **What we hope to achieve with Status?**
 ---------------------------
 
-- Minimise the barrier of entry to cryptocurrencies.
+- The ability to use cryptocurrencies as opposed to fiat to make any form of payment needs to be made possible. Status will minimise the barrier of entry to cryptocurrencies.
 
-- Mass-user adoption through a fun, easy instant messaging and app browsing.
+- Ultimately, Status will evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use. For a first release, however, the focus rests upon engaging the existing community with a compelling product that embraces the over-arching ideology outlined in 1.3.
+
 
 **2.2.6** **Which customer needs will the product meet?**
 ---------------------------
@@ -223,7 +224,5 @@ The key features of Status are as follows:
 ### **2.3.3** **Additional Notes**
 
 - Currently there exists a large amount of overlap between the target audience from an End-User perspective, and Developers who wish to integrate with our Developer Program. But with time our target users will become more general, and the way we market our Developer Program will be quite different to the we market the product itself.
-
-- Ultimately, Status will evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use, but for a first release, our focus rests upon engaging the existing community with a compelling product that embraces this over-arching ideology outlined in 1.3.
 
 - Status is not limited to financial transactions, and this distinction is an important one to make as it sets us apart from our competitors.
