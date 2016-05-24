@@ -111,7 +111,7 @@ It is worth noting Status bears some resemblence to the Chinese messaging giant 
 **2.2.2** **Who will use Status?**
 ---------------------------
 
-Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status.
+Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status. This community is made up of developers and a tech-savvy audience who already see clearly benefits of the Block chain.
 
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
@@ -189,7 +189,7 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 - A Slack / Sub-reddit will be created with an active moderator.
 - Twitter and FB page with queued content using Buffer.
 
-** Developer Contests **
+**Developer Contests**
 - A subset of this community building will be hosting [a contest](http://gtec.berlin/blockchaincontest/) for creating a DApp and give out cash prizes. Developer' must product an open source product and willing to integrate with Status.
 
 **Media Presence**
@@ -220,12 +220,10 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 
 ### **2.3.2** **3rd-Party Dependencies**
 
-/// Question 10
+- Ethereum.
 
-Please, list the third party systems which will be used as a part of
-Status application and the 3d-party systems which Status app will be
-integrated with. Note: You can define just a list and brief description
-of each system (or provide the references to). Details will be added
-later (after clarification call).
+### **2.3.3** **Additional Notes**
 
-///
+- Currently there exists a large amount of overlap between the target audience from an End-User perspective, and Developers who wish to integrate with our Developer Program. But with time our target users will become more general, and the way we market our Developer Program will be quite different to the we market the product itself.
+
+- Status is not limited to financial transactions, and this distinction is an important one to make as it sets us apart from our competitors.
