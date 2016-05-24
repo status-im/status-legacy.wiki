@@ -76,7 +76,7 @@ Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.e
 
 Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553).
 
-**2.1.2** **The world Status lives in.**
+**2.1.2** **The World Status lives in.**
 ---------------------------
 
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
@@ -140,7 +140,7 @@ Developers want to focus on building great products (DApps). Instead they are fo
 
 - Advertising, marketing and user acquisition. Status removes the headache of acquisition, and let real customers determine the popularity of your DApp based on its merit, not ability to advertise.
 
-**2.2.5** **What is the product?**
+**2.2.6** **What is the product?**
 
 
 Tips: Please, describe what makes the Product stand out.
@@ -148,9 +148,9 @@ Tips: Please, describe what makes the Product stand out.
 It can be presented as a list of unique advantages with brief
 description.
 
-///
 
-///Question 6
+**2.2.7** **Who are our main comeptitors?**
+---------------------------
 
 Who are your main competitors?
 - https://mycelium.com/
@@ -165,15 +165,14 @@ Cons: Uses Graphene, doesn’t appear to be well-integrated with Ethereum.
 Pros: Already Established, nice client and interface
 Cons: currently only Bitcoin and Only payments
 
-/// Question 7
-
-How can you monetise your Product?
+**2.2.8** **How can you monetise your Product?**
+---------------------------
 
 Status will monetise from default DApps, such as p2p fiat/crypto exchange.
 
-///
 
-/// Question 8
+**2.2.9** **How can you monetise your Product?**
+---------------------------
 
 How do you plan to distribute the Product?
 
@@ -183,7 +182,7 @@ use to deliver the Product to the market.
 ///
 
 **2.3 Functional Overview**
-—————————————
+=============================
 
 ### **2.3.1** **Key Functionalities**
 
