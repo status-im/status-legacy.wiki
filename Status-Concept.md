@@ -46,7 +46,7 @@ Ethereum represents an entirely new paradigm, and while it’s community is stil
 
 Ethereum comes at a time when trust in government is at a [sixty year low](http://www.people-press.org/2014/11/13/public-trust-in-government/). Corruption runs rampart [through society](https://www.iaca.int/images/news/2016/Corruption_Perceptions_Index_2015_report.pdf), and a myriad of [public scandals](http://www.nytimes.com/2016/04/04/us/politics/leaked-documents-offshore-accounts-putin.html) only begin to scratch the surface of the systemic problems we face as a species. Naturally, these public outings only serve to villainize the individuals involved, but seldom shed light upon the failures in our systems to protect against the shortcomings of human behaviour.
 
-Thankfully, the block chain as an unalterable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
+Thankfully, the blockchain as immutable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
 
 Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can create digital currency without a centralised institution controlling it’s supply, decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
 
@@ -109,7 +109,7 @@ It is worth noting Status bears some resemblence to the Chinese messaging giant 
 **2.2.2** **Who will use Status?**
 ---------------------------
 
-Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status. This community is made up of developers and a tech-savvy audience who already see clearly benefits of the Block chain.
+Our focus initially is on the Ethereum community and cryptocurrency community at large, those who already see this world, who understand the concepts behind them, but ultimately everyone who wishes to partake in this society will be using Status. This community is made up of developers and a tech-savvy audience who already see clearly benefits of the blockchain.
 
 We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and Android devices 5.1/6.0+
 
@@ -129,7 +129,7 @@ Because Ethereum can be viewed as a new nation unbound by physical borders where
 ---------------------------
 **For End Users:**
 
-- The majority of existing applications that use the Block chain are severely lacking in terms of design. Status will create a beautiful user experience.
+- The majority of existing applications that use the blockchain are severely lacking in terms of design. Status will create a beautiful user experience.
 
 - A great number of potential customers want to use cryptocurrencies, but the process of acquiring tokens is too confusing and cumbersome. Status will minimise the barrier of entry with our P2P exchange feature.
 
