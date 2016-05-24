@@ -42,27 +42,44 @@ document.
 
 History is replete with transformations enabled by new tools and infrastructure. The Roman casinos mayo be been built for the military, but the value was in facilitating commerce. Ben Franklin recognised the importance of a postal system in uniting a new nation.
 
-Ethereum represents an entirely new paradigm, and while it’s community is still rather small, in time it will restructure a the very fabric of our society. This importance cannot be understated, and the multi-billion dollar market that has emerged as a result of its innovation is a testament to adoption intent it has sparked amongst both Fortune 500 companies, and hobbyists alike.
+Ethereum represents an entirely new paradigm, and while it’s community is still rather small, in time it will restructure a the very fabric of our society. This importance cannot be understated, nor the potential social consequences. The resulting multi-billion dollar market has emerged in just a few short years serves as a testament to adoption intent, and excitement that has been fostered amongst both Fortune 500 companies, and hobbyists alike.
 
-This comes at a time when trust in government is at an all time low (reference PEWS), corruption runs rampart through society, and a myriad of public scandals only begin to scratch the surface of such systemic problems (reference Panama Papers).
+Ethereum comes at a time when trust in government is at a [sixty year low](http://www.people-press.org/2014/11/13/public-trust-in-government/). Corruption runs rampart [through society](https://www.iaca.int/images/news/2016/Corruption_Perceptions_Index_2015_report.pdf), and a myriad of [public scandals](http://www.nytimes.com/2016/04/04/us/politics/leaked-documents-offshore-accounts-putin.html) only begin to scratch the surface of the systemic problems we face as a species. Naturally, these public outings only serve to villainize the individuals involved, but seldom shed light upon the failures in our systems to protect against the shortcomings of human behaviour.
 
-But the block chain as an unalterable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into a world that embraces exciting new technology, stamps out corruption, and rids ourselves of the shackles of archaic systems stifling civil progress.
+Thankfully, the block chain as an unalterable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
 
-Simply speaking, solutions to address these issues weren’t possible before. With Ethereum, we can create digital currency without a centralised institution controlling it’s supply, decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or archaic systems, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport.
+Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can create digital currency without a centralised institution controlling it’s supply, decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
 
-It is crucial to view the Ethereum Project as a whole from a very wide lens in order to truly grasp what Status’ aims to achieve.
+It is crucial to view the Ethereum Project as a whole from a very wide lens in order to truly grasp what Status’ aims to achieve. Status is the first iteration of our vision of what the future will be; Ethereum as the foundation layer of society, in a world where Ethereum makes up the underlying system of societal activity.
 
-Status is the first iteration of our vision of what the future will be, with Ethereum as the foundation layer of society, in a world where Ethereum makes up the underlying system of societal activity.
+Such ambitious projects are never without their challenges. It would be naive to think otherwise.
+Thankfully there are already a growing number of highly talented teams exploring Ethereum’s capabilities, and each working on the separate components to actualise these zealous ideals, and in most cases using completely open source licenses.
 
-Reaching this future is not without its challenges, and with Status we tackle the problem of adoption by making Ethereum part of users daily lives and interactions.
+Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users' daily lives and interactions.
+
+This will address two of the major problems that has plagued the blockchain towards mass adoption; usability and distribution. Status will ultimately evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use. For a first release, our focus rests upon engaging the existing community with a compelling product that embraces this over-arching ideology.
 
 **2** **OVERALL DESCRIPTION**
 =============================
 
-**2.1** **The world Status lives in.**
+**2.1.1** **Key concepts.**
 ------------------------
 
+In addition to understanding the basics of the Blockchain as a technology, one needs to grasp some of the key concepts that encompass Status’ use cases. Plenty of literature exists to explain each of the follow concepts in greater detail, and the below is an oversimplification.
+
+Smart contracts - a piece of code which automates the 'if this happens then do that' part of traditional contracts. Computer code behaves in clear, concise ways, and eliminates the linguistic nuances of human languages. Smart contracts are better than traditional contracts, as there are less potential points of contention, distributed, transparent, unalterable, and can be executed in near-real time.
+
+IoT - Internet of Things describes the network of physical objects with the ability to transfer data over a network without requiring human-to-human or human-to-computer interaction. In other words, this is the concept of basically connecting any device with an on and off switch to the Internet. As an industry IoT is growing dramatically,
+[Cisco’s Forecasters](https://www.cisco.com/c/dam/en_us/about/ac79/docs/innov/IoE_Economy.pdf) put this in the tens of trillions come 2022.
+
+Autonomous Entitiesand DApps - please refer to [Vitalki’s Post](https://blog.ethereum.org/2014/05/06/daos-dacs-das-and-more-an-incomplete-terminology-guide/) on Ethereum’s blog.
+
+Ethereum Use Cases - An [incomplete list](https://medium.com/@AroundTheBlock_/a-current-list-of-use-cases-for-ethereum-b8caa5807553)
+
+**2.1.2** **The world Status lives in.**
+
 With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation for society where our digital systems, autonomous entities and humans are considered first-class citizens. This foundation is a natural progression as we move into what the World Economic Forum is calling the [4th Industrial Revolution](https://www.weforum.org/agenda/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/).
+
 A world where the Internet of Things is prevalent in every facet of our lives and the border between the real world and digital world becomes blurred.
 
 Ethereum offers objective truth, fair-use to any data or smart contract in it's network, it offers voluntary and permission-less participation. These are values we must adhere to.
@@ -84,7 +101,7 @@ We are targeting modern smart phones from today, both iPhone 6 (iOS 9.2+) and An
 
 /// Which geographic targets we are targeting?
 
-Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, our work must generally work regardless of where we are in the world. 
+Because Ethereum can be viewed as a new nation unbound by physical borders where participation is voluntary and permission-less, our work must generally work regardless of where we are in the world.
 
 What we hope to achieve with Status?
 
@@ -125,7 +142,7 @@ description.
 
 Who are your main competitors?
 - https://mycelium.com/
-Pros: Well established, p2p exchange, 
+Pros: Well established, p2p exchange,
 Cons: ugly interface
 
 - http://my-echo.com/
