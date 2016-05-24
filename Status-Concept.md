@@ -147,21 +147,21 @@ Developers want to focus on building great products (DApps). Instead they are fo
 **2.2.7** **Who are our Main Competitors?**
 ---------------------------
 
-- [Mycelium](https://mycelium.com/)
+- [Mycelium](https://mycelium.com/) -
 Pros: Well established, p2p exchange,
 Cons: Ugly Interface
 
-- [Circle](https://www.circle.com/)
+- [Circle](https://www.circle.com/) -
 Pros: Already Established, nice client and interface. Simple core feature-set on the marketing side.
 Cons: Currently only Bitcoin and Only payments
 
-- [Echo](http://my-echo.com/)
+- [Echo](http://my-echo.com/) -
 Pros: Good marketing / promotion
 Cons: Uses Graphene, doesn’t appear to be well-integrated with Ethereum.
 
 - [Coinbase](https://www.coinbase.com/) - Not a direct competitor but the most established and highly valued company within the Bitcoin space.
 
-- [Xapo](https://xapo.com/)
+- [Xapo](https://xapo.com/) - 40M USD Raised by prestigious VC Firms.
 
 **2.2.8** **How can you monetise your Product?**
 ---------------------------
