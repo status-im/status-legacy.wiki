@@ -79,7 +79,7 @@ In addition to understanding the basics of the Blockchain as a technology, one n
 
 *DApp Browser* - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. A layman could view this functionality as a type of App Store which provides the end user with a way of discovering decentralized Apps (DApps). From a developer perspective however, it is a browser, not a store. One can draw some parallels to using [Web Browsers](https://en.wikipedia.org/wiki/History_of_the_web_browser) in the early 90's before a large number of Websites were available to be accessed (similar to Ethereum today), contrasted with present day Chrome which has both a browser and an extensions browser (branded ['Chrome Web Store'](https://chrome.google.com/webstore/category/extensions), similar to Ethereum in a few years from now.
 
-*Trustless* - This concept is explained [here](https://blog.ethereum.org/2015/04/27/visions-part-2-the-problem-of-trust/)
+*Trustless Technology* - This concept is explained [here](https://blog.ethereum.org/2015/04/27/visions-part-2-the-problem-of-trust/)
 
 **2.1.2** **The World Status lives in.**
 ---------------------------
