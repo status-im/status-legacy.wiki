@@ -9,6 +9,8 @@ sessions. The document aims to provide high-level functional and
 non-functional requirements description of the MVP version of the Status
 platform.
 
+This document begins by describing the high level objectives of the Ethereum project, and the ideology of the blockchain community at large. A more practical look at Status in it’s first iteration begins at 2.2.1.
+
 **1.2** **Intended Audience**
 -----------------------------
 
@@ -54,8 +56,7 @@ The possibilities span across nearly every industry, spanning from gambling to t
 
 It is crucial to view the Ethereum Project as a whole from a very wide lens in order to truly grasp what Status’ aims to achieve. Status is the first iteration of our vision of what the future will be; Ethereum as the foundation layer of society, in a world where Ethereum makes up the underlying system of societal activity.
 
-Such ambitious projects are never without their challenges. It would be naive to think otherwise.
-Thankfully there are already a growing number of highly talented teams exploring Ethereum’s capabilities, and each working on the separate components to actualise these zealous ideals, and in most cases using completely open source licenses.
+Such ambitious projects are never without their challenges. It would be naive to think otherwise. Thankfully there are already a growing number of highly talented teams exploring Ethereum’s capabilities, and each working on the separate components to actualise these zealous ideals, and in most cases using completely open source licenses.
 
 Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users’ lives and daily interactions.
 
@@ -87,7 +88,7 @@ With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation
 
 Ten years from now, based on the current exponential trends in technology, the world will evolve into a much different place. This will be a world where the Internet of Things is prevalent in every facet of our lives, and the border between the real world and digital world becomes blurred.
 
-How do we envision the future?
+*How do we envision the future?*
 
 Everything you can think of will be operated or accessed from a mobile device (or it’s next form factor - AR in some form).
 Doors will lock and unlock themselves for you automatically, and for your friends and family when you're expecting them.
@@ -95,10 +96,11 @@ Lights, appliances, and every physical item you own will be connected to the int
 
 Road deaths will become a thing of the past, and autonomous vehicles will replace current means of transport. Through more efficient supply chain management, coupled with the advancement of drones, nearly any goods in the world can be delivered directly to your person in under an hour.
 
-Voting in a democracy will be provably fair, and meritocracy will be far more prevalent in our organisational structures. Nations and states will become more borderless, and discrimination based on ones background bygone.
+Voting in a democracy will be provably fair. Nations and states will become more borderless, and discrimination based on ones background bygone.
 
-Identity will no longer dependent on a governing bureaucracy for issuance, and it will be self-sovereign.
-Transparency regarding public expenditure will be a given, not a privilege.
+Identity will no longer dependent on a governing bureaucracy for issuance, and it will be self-sovereign. Transparency regarding public expenditure will be a given, not a privilege.
+
+The [growing wealth inequality](https://fortunedotcom.files.wordpress.com/2014/10/pikettyqje.pdf), likely to continue over time through technological unemployment, could be curbed through Basic Income on the blockchain
 
 No longer will land rights be stripped away by the powerful, nor their deeds disputed by many. Lawless countries will have a functional legal framework through smart contracts, despite their Governments inability to make their old systems work.
 
@@ -110,38 +112,32 @@ Communication will be encrypted, but just as importantly, double standards among
 
 Just imagine this world. This is a world where centralised institutions weilding unchecked power over others will have potentially corrupt actions restricted, and the failing of our own human nature can guarded against, in a system that protects civil liberties while maintaining our individual freedom.
 
-Reforming complex systems, and changing the balance of power make sound like a futile task, and we have no disillusions as to the difficulty of such an undertaking, nor how this may appear as nothing more than a pipe dream to many. But this is a worthy goal to strive for, and the reality is, nearly all of this technology is available, and accessible today, it’s the implementation that’s so very challenging.
+Reforming complex systems, and changing the balance of power make sound like a futile task, and we have no disillusions as to the difficulty of such an undertaking, nor how this may appear as nothing more than a pipe dream to many. But this is a worthy goal to strive for, and the reality is, nearly all of this technology is available, and accessible today, but it’s the implementation that’s so very challenging.
 
 But with the promise of the blockchain, we can propel human progress towards this bright future, and even if only a couple of these goals are met in the near-term, it would have a profound impact on civilisation as a whole.
 
-Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation.
-These are values we must adhere to.
+Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation, and it cleanly seperates order from law. These are values we must adhere to.
+
+This first iteration of Status will be a far-cry from this idealistic future, but when this technology is in it’s infancy, one is confined to taking only small-steps in the right direction, and attempt to first tackle the major problems towards implementing the blockchain into all aspects of our lives.
 
 [*http://status.im/*](http://status.im/)
 
 **2.2.1** **Status’ place in that world**
 ---------------------------
 
-Status is an open source project. It’s the first iteration of a vision of how we’d like to interact in & with this world.
-This first iteration is a far-cry from the idealistic future painted above, but when this technology is in it’s infancy, one is confined to taking only baby-steps in the right direction.
+Status is a hybrid instant messaging platform and DApp (distributed application) browser.
 
-Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser.
-It’s a tool for communication, where one can communicate in a natural way with not only friends & family, but also with DApps.
+As social creatures, we have an inherent need to communicate. Status is a tool for more effective communication. Naturally, as a messaging platform, in terms of UX, Status resembles existing messaging apps the average smartphone user is already familiar with (think WhatsApp or Facebook Messenger), but will provide exciting news ways of communicating and interacting with the world around us.
 
-It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
+It transcends the idea of encrypted messaging and social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
 
-This is a format we are all familiar with, as is not unlike traditional messaging apps (WhatsApp for example) in terms of UI.
+Hence, not only can users send encrypted messages between friends and families, and fee-less payments from within the same chat, but users can also communicate with DApps from within the same chat list. Status makes no distinction between the two.
 
-Instead Status creates a platform for communication,
+Through these DApps, we can replaces the plastic, leather and misshapen metal in our pockets, and integrates those functions into our smartphones. Status’ Developer Program makes it easy for DApp developers to be listed in our DApp Browser, and to reach our customer-base without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
 
-Status replaces the plastic, leather and misshapen metal in our pockets, and integrates those functions into our smartphones.
+Status comes preinstalled with default DApps we have developed, and will become rich with DApps over time as more Developer's integrate with our platform.
 
-
-In more layman terms Status, is not unlike messaging apps everyone is already familiar with (think WhatsApp and Facebook Messenger), but will allow users to do other interesting things directly from within the app (like payments to friends, exchanging currency, paying bills), as well as discovering and exploring other DApps that use the Ethereum Blockchain.
-
-Status’ Developer Program makes it easy for DApp developers to be listed in our DApp Browser, and to reach our customer-base without having to worry about about User Interface, Know-Your-Customer or User Acquisition.
-
-Status comes preinstalled with default DApps we have developed, and will become rich with DApps over time as more Developer's integrate with our platform. These are a wallet to store your currency, and a peer-to-peer Exchange to trade currency.
+These are a wallet to store your currency, and a peer-to-peer Exchange to trade currency.
 
 It is worth noting Status bears some resemblence to the Chinese messaging giant [WeChat](http://a16z.com/2015/08/06/wechat-china-mobile-first/), which is integrated into the daily lives of over 700 million users.
 
@@ -160,7 +156,11 @@ Because Ethereum can be viewed as a new nation unbound by physical borders where
 **2.2.4** **What we hope to achieve with Status?**
 ---------------------------
 
-- The ability to use cryptocurrencies as opposed to fiat to make any form of payment needs to be made possible. Status will minimise the barrier of entry to cryptocurrencies.
+- The ability to use cryptocurrencies as opposed to fiat, in any setting or context. Status will minimise the barrier of entry to cryptocurrencies.
+
+- A decentralised method of communicating securely, without having to fear others could spy upon your communication.
+
+- Promote the IoT economy, and use Status to control your doors, appliance, and possessions.
 
 - Ultimately, Status will evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use. For a first release, however, the focus rests upon engaging the existing community with a compelling product that embraces the over-arching ideology outlined in 1.3.
 
@@ -209,7 +209,7 @@ Cons: Uses Graphene, doesn’t appear to be well-integrated with Ethereum.
 **2.2.8** **How can you monetise your Product?**
 ---------------------------
 
-Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
+The core functionality will be, and will always remain free. Status will, however monetise from default DApps, such as P2P Fiat/Crypto Exchange, taking very small fees for such services.
 
 **2.2.9** **How do you plan to distribute the Product?**
 ---------------------------
@@ -231,6 +231,7 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 
 **Media Presence**
 - We will bring on a videographer and release a series of videos explaining our vision, once the marketing messaging is clearly defined. These videos can be promoted using Youtube Ads.
+
 - Use Medium or similar and drip feed content and blog posts to build following.
 
 **2.3 Functional Overview**
@@ -241,17 +242,18 @@ Status will monetise from default DApps, such as P2P Fiat/Crypto Exchange.
 The key features of Status are as follows:
 
 **Social Messaging and Payments**
-- Message friends and family
-- Seamlessly send currency from within chats
-- Sign and execute smart contracts from within chats
+- Message friends and family, with encrypted messaging.
+- Seamlessly send currency from within chats.
+- Sign and execute smart contracts from within chats.
 
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new finacial related DApp.
+- Create a single, self-sovereign digital identify that can be used across all Ethereum-related DApps.
 
 **P2P / Crypto Exchange (Default DApp)**
 - Transfer between Fiat and Cryptocurrency using the P2P exchange marketplace
-- Find local sellers to transfer from Cash to Cyptocurrency
-- See reviews/trust ratings of anyone you trade with
+- Find local sellers to transfer from Cash to Cryptocurrency, or vice versa.
+- See reviews/trust ratings of anyone you trade with.
 
 **Wallet (Default DApp)**
 - Store currency in many different crytocurrencies safely and securely
