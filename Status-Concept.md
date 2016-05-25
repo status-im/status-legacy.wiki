@@ -110,11 +110,11 @@ Energy can be freely traded in a decentralised fashion amongst households in a p
 
 Communication will be encrypted, but just as importantly, double standards amongst private communication between the masses, and the powerful few will no longer be lopsided.
 
-Just imagine this world. This is a world where centralised institutions weilding unchecked power over others will have potentially corrupt actions restricted, and the failing of our own human nature can guarded against, in a system that protects civil liberties while maintaining our individual freedom.
+Just imagine this world. This is a world where centralised institutions weilding unchecked power over others will have potentially corrupt actions restricted, and the failing of our own human nature can guarded against, in a system that protects civil liberties while maintaining our individual freedom. Our team here at Status wants to play a very small part in realizing these ambitions goals.
 
 Reforming complex systems, and changing the balance of power make sound like a futile task, and we have no disillusions as to the difficulty of such an undertaking, nor how this may appear as nothing more than a pipe dream to many. But this is a worthy goal to strive for, and the reality is, nearly all of this technology is available, and accessible today, but it’s the implementation that’s so very challenging.
 
-But with the promise of the blockchain, we can propel human progress towards this bright future, and even if only a couple of these goals are met in the near-term, it would have a profound impact on civilisation as a whole.
+With the promise of the blockchain, we can propel human progress towards this bright future, and even if only a couple of these goals are met in the near-term, it would have a profound impact on civilisation as a whole.
 
 Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation, and it cleanly seperates order from law. These are values we must adhere to.
 
