@@ -100,7 +100,7 @@ Voting in a democracy will be provably fair. Nations and states will become more
 
 Identity will no longer dependent on a governing bureaucracy for issuance, and it will be self-sovereign. Transparency regarding public expenditure will be a given, not a privilege.
 
-The [growing wealth inequality](https://fortunedotcom.files.wordpress.com/2014/10/pikettyqje.pdf), likely to continue over time through technological unemployment, could be curbed through Basic Income on the blockchain
+The [growing wealth inequality](https://fortunedotcom.files.wordpress.com/2014/10/pikettyqje.pdf), likely to continue over time due to robotics and technological unemployment will be curbed through Basic Income on the blockchain.
 
 No longer will land rights be stripped away by the powerful, nor their deeds disputed by many. Lawless countries will have a functional legal framework through smart contracts, despite their Governments inability to make their old systems work.
 
