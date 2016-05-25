@@ -48,7 +48,7 @@ Ethereum comes at a time when trust in government is at a [sixty year low](http:
 
 Thankfully, the blockchain as immutable, distributed, digital ledger, and more specifically Ethereum, breathes new hope into our future. Providing we embrace this new technology, we can stamp out corruption, and rid ourselves of the shackles of archaic systems stifling civil progress.
 
-Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can not only create digital currency without a centralised institution controlling it's supply, but also decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals. 
+Prior to Ethereum, solutions to address these issues weren’t possible. Using Ethereum as the backbone, we can not only create digital currency without a centralised institution controlling it's supply, but also decentralised self sovereign identity without bureaucracy, national and international payments with almost no transactional costs or outdated processes, transparent funds of public expenditure without blind trust in individuals.
 
 The possibilities span across nearly every industry, spanning from gambling to transport, and are by no means limited by only finance.
 
@@ -58,7 +58,6 @@ Such ambitious projects are never without their challenges. It would be naive to
 Thankfully there are already a growing number of highly talented teams exploring Ethereum’s capabilities, and each working on the separate components to actualise these zealous ideals, and in most cases using completely open source licenses.
 
 Status aims to bring together these existing projects built on Ethereum, while adding our own tools to help enable the growth of the entire ecosystem. Status is the beautiful user experience that’s currently lacking, and will make Ethereum part of users’ lives and daily interactions.
-
 
 **2** **OVERALL DESCRIPTION**
 =============================
@@ -79,7 +78,7 @@ In addition to understanding the basics of the Blockchain as a technology, one n
 
 *DApp Browser* - This concept is explained [here](https://www.youtube.com/watch?v=IgNjs_WaFSc) through Ethereum’s desktop app browser ‘Mist’. A layman could view this functionality as a type of App Store which provides the end user with a way of discovering decentralized Apps (DApps). From a developer perspective however, it is a browser, not a store. One can draw some parallels to using [Web Browsers](https://en.wikipedia.org/wiki/History_of_the_web_browser) in the early 90's before a large number of Websites were available to be accessed (similar to Ethereum today), contrasted with present day Chrome which has both a browser and an extensions browser (branded ['Chrome Web Store'](https://chrome.google.com/webstore/category/extensions), similar to Ethereum in a few years from now.
 
-*Trustless*
+*Trustless* - This concept is explained [here](https://blog.ethereum.org/2015/04/27/visions-part-2-the-problem-of-trust/)
 
 **2.1.2** **The World Status lives in.**
 ---------------------------
@@ -88,33 +87,55 @@ With Smart Contracts on Blockchains - Ethereum, we are creating a new foundation
 
 Ten years from now, based on the current exponential trends in technology, the world will evolve into a much different place. This will be a world where the Internet of Things is prevalent in every facet of our lives, and the border between the real world and digital world becomes blurred.
 
-With the promise of the blockchain, we can ensure this future is a bright one. Just imagine a world where centralized institutions weilding unchecked power over others become a thing of the past, and the failing of our own human nature are guarded against in a system that protects civil liberties while maintaining our freedom.
+How do we envision the future?
 
-Try to envision a future:
-- Where the lights, appliances, and every device can be controlled from a mobile device.
-- Where doors unlock themselves for both you, and your friends & family when you're expecting them.
-- Where drones can deliver almost any goods available for sale in the world in a matter of hours.
-- Where cars drive themsleves and can pick you up using your mobile, with zero chance of injury.
-- Where currency and assets can be stored safely on the blockchain without blind trust in a corporation.
-- Where indentity is self sovereign, and no longer dependent on a governing bureaucracy.
-- Where voting in a democracy is provably fair.
-- Where grandparents can know with certainty that the assets in their Wills will be distributed to their rightful recipient. Automatically.
-- Where land rights can't be stripped away by the powerful.
-- Where encrypted communication.
-- Where transparency is a given, not a privilege.
+Everything you can think of will be operated or accessed from a mobile device (or it’s next form factor - AR in some form).
+Doors will lock and unlock themselves for you automatically, and for your friends and family when you're expecting them.
+Lights, appliances, and every physical item you own will be connected to the internet.
 
-Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation. These are values we must adhere to.
+Road deaths will become a thing of the past, and autonomous vehicles will replace current means of transport. Through more efficient supply chain management, coupled with the advancement of drones, nearly any goods in the world can be delivered directly to your person in under an hour.
+
+Voting in a democracy will be provably fair, and meritocracy will be far more prevalent in our organisational structures. Nations and states will become more borderless, and discrimination based on ones background bygone.
+
+Identity will no longer dependent on a governing bureaucracy for issuance, and it will be self-sovereign.
+Transparency regarding public expenditure will be a given, not a privilege.
+
+No longer will land rights be stripped away by the powerful, nor their deeds disputed by many. Lawless countries will have a functional legal framework through smart contracts, despite their Governments inability to make their old systems work.
+
+Currency and assets will be stored safely on the blockchain without blind trust in a corporation. The older generation can sleep easily knowing with complete certainty that the assets in their Wills will be distributed to their rightful recipient automatically should they pass.
+
+Energy can be freely traded in a decentralised fashion amongst households in a peer-to-peer fashion, without a monopoly or oligopoly controlling the prices.
+
+Communication will be encrypted, but just as importantly, double standards amongst private communication between the masses, and the powerful few will no longer be lopsided.
+
+Just imagine this world. This is a world where centralised institutions weilding unchecked power over others will have potentially corrupt actions restricted, and the failing of our own human nature can guarded against, in a system that protects civil liberties while maintaining our individual freedom.
+
+Reforming complex systems, and changing the balance of power make sound like a futile task, and we have no disillusions as to the difficulty of such an undertaking, nor how this may appear as nothing more than a pipe dream to many. But this is a worthy goal to strive for, and the reality is, nearly all of this technology is available, and accessible today, it’s the implementation that’s so very challenging.
+
+But with the promise of the blockchain, we can propel human progress towards this bright future, and even if only a couple of these goals are met in the near-term, it would have a profound impact on civilisation as a whole.
+
+Ethereum offers objective truth, fair-use to any data or smart contract in it’s network, it offers voluntary and permission-less participation.
+These are values we must adhere to.
 
 [*http://status.im/*](http://status.im/)
 
 **2.2.1** **Status’ place in that world**
 ---------------------------
 
-Status is an open source project, and our first iteration of a vision of how we interact in & with this world, it replaces the plastic, leather and misshapen metal in our pockets and integrates those functions into our smartphones. 
+Status is an open source project. It’s the first iteration of a vision of how we’d like to interact in & with this world.
+This first iteration is a far-cry from the idealistic future painted above, but when this technology is in it’s infancy, one is confined to taking only baby-steps in the right direction.
 
-Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser. 
+Status’ first form is a hybrid instant messaging platform and DApp (distributed application) browser.
+It’s a tool for communication, where one can communicate in a natural way with not only friends & family, but also with DApps.
 
 It transcends the idea of social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
+
+This is a format we are all familiar with, as is not unlike traditional messaging apps (WhatsApp for example) in terms of UI.
+
+Instead Status creates a platform for communication,
+
+Status replaces the plastic, leather and misshapen metal in our pockets, and integrates those functions into our smartphones.
+
 
 In more layman terms Status, is not unlike messaging apps everyone is already familiar with (think WhatsApp and Facebook Messenger), but will allow users to do other interesting things directly from within the app (like payments to friends, exchanging currency, paying bills), as well as discovering and exploring other DApps that use the Ethereum Blockchain.
 
@@ -142,7 +163,6 @@ Because Ethereum can be viewed as a new nation unbound by physical borders where
 - The ability to use cryptocurrencies as opposed to fiat to make any form of payment needs to be made possible. Status will minimise the barrier of entry to cryptocurrencies.
 
 - Ultimately, Status will evolve into a palatable mass-market platform/browser that any tech-savvy mobile user can grasp and use. For a first release, however, the focus rests upon engaging the existing community with a compelling product that embraces the over-arching ideology outlined in 1.3.
-
 
 **2.2.6** **Which customer needs will the product meet?**
 ---------------------------
@@ -233,7 +253,7 @@ The key features of Status are as follows:
 - Find local sellers to transfer from Cash to Cyptocurrency
 - See reviews/trust ratings of anyone you trade with
 
-**Wallet (Default DApp)** 
+**Wallet (Default DApp)**
 - Store currency in many different crytocurrencies safely and securely
 
 ### **2.3.2** **3rd-Party Dependencies**
