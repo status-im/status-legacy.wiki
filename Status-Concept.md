@@ -129,7 +129,7 @@ Status is a hybrid instant messaging platform and DApp (distributed application)
 
 As social creatures, we have an inherent need to communicate. Status is a tool for more effective communication. Naturally, as a messaging platform, in terms of UX, Status resembles existing messaging apps the average smartphone user is already familiar with (think WhatsApp or Facebook Messenger), but will provide exciting news ways of communicating and interacting with the world around us.
 
-It transcends the idea of encrypted messaging and social payments, by creating a platform for distributed applications to create more meaningful conversations, social smart contracts.
+It transcends the idea of encrypted messaging and social payments, by expanding to a platform for distributed applications, to create more meaningful conversations (social smart contracts).
 
 Hence, not only can users send encrypted messages between friends and families, and fee-less payments from within the same chat, but users can also communicate with DApps from within the same chat list. Status makes no distinction between the two.
 
