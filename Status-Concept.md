@@ -247,7 +247,7 @@ The key features of Status are as follows:
 - Sign and execute smart contracts from within chats.
 
 **KYC / Identity**
-- Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new finacial related DApp.
+- Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
 - Create a single, self-sovereign digital identify that can be used across all Ethereum-related DApps.
 
 **P2P / Crypto Exchange (Default DApp)**
