@@ -270,6 +270,7 @@ The key features of Status are as follows:
 
 
 ============ OPEN QUESTIONS SECTION ===================
+
 1. Do you plan to develop the Admin feature of the app? 
 Simple examples: 
 As an Admin you would like to change the wording in the app  
