@@ -31,7 +31,7 @@ document.
     > understanding of requirements.
 
 -   To understand how the system is supposed to function towards
-    > attaining the business value. Also to identity possible changes in
+    > attaining the business value. Also to identify possible changes in
     > the future and enhance the approach.
 
 **External stakeholders (investors, partners, etc):**
@@ -267,3 +267,25 @@ The key features of Status are as follows:
 - Currently there exists a large amount of overlap between the target audience from an End-User perspective, and Developers who wish to integrate with our Developer Program. But with time our target users will become more general, and the way we market our Developer Program will be quite different to the we market the product itself.
 
 - Status is not limited to financial transactions, and this distinction is an important one to make as it sets us apart from our competitors.
+
+
+============ OPEN QUESTIONS SECTION ===================
+1. Do you plan to develop the Admin feature of the app? 
+Simple examples: 
+As an Admin you would like to change the wording in the app  
+As an Admin you would like to see stats of the app usage (amount of launching during the day, average session duration, etc)
+More complex examples:
+As an Admin you would like to moderate the internal DApps (for example the fee of transactions) and the external DApps (to approve connection or disable the already connected DApp).
+
+2. Social Messaging and Payments: How does User search and find other Users? 
+(it will be some general database or User's contact list will be based on contact list that is stored on the device? Or it will be managed by Ethereum? )
+
+3. Verify your identity once through our simple process. Could you please describe the process in general?
+
+4. Please specify the types of Users if any (not developers)?
+If any user type has sub-type, please, specify it also.
+For example, some regular User can be Seller as well as Buyer of currency.
+In terms of contracts, as I understood, there are 2 types - Customer and Contractor. 
+
+
+  
