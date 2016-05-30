@@ -253,11 +253,11 @@ The key features of Status are as follows:
 - Browse, store and group contacts (a contact being any user or entity a user chooses to interact with)
 
 Screenshots:
-[Chat List](http://screencast.com/t/Dn4YUfcU9)
-[Chats and Commands](http://screencast.com/t/huTSJgMyde0P)
-[Group Chats](http://screencast.com/t/2dRPGKLQ)
-[Sending Payments](http://screencast.com/t/bFTKtsVS8oge)
-[Commands and Smart Contracts from Within Chats](http://screencast.com/t/3SCMXQe9jJm)
+- [Chat List](http://screencast.com/t/Dn4YUfcU9)
+- [Chats and Commands](http://screencast.com/t/huTSJgMyde0P)
+- [Group Chats](http://screencast.com/t/2dRPGKLQ)
+- [Sending Payments](http://screencast.com/t/bFTKtsVS8oge)
+- [Commands and Smart Contracts from Within Chats](http://screencast.com/t/3SCMXQe9jJm)
 
 
 **Discover**
@@ -266,7 +266,7 @@ Screenshots:
 - Users can browse for new DApps they’d like to try out.
 
 Screenshots:
-[Discover Home, Tag Search](http://screencast.com/t/xdAJWyHn8hxl)
+- [Discover Home, Tag Search](http://screencast.com/t/xdAJWyHn8hxl)
 
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
