@@ -249,6 +249,15 @@ The key features of Status are as follows:
 - Message friends and family, with encrypted messaging.
 - Seamlessly send currency from within chats.
 - Sign and execute smart contracts from within chats.
+- Browse, store and group contacts (a contact being any user or entity a user chooses to interact with)
+
+![Contacts List](http://content.screencast.com/users/carlbennetts/folders/Jing/media/22e306f6-dc5a-4fcb-91c4-921d2d284e8d/00000004.png)
+
+
+**Discover**
+- Discover is a hash-tag based way of connecting with other members and autonomous entities within the community, through their Statuses.
+- Users can explore services offered by other members and autonomous entities.
+- Users can browse for new DApps they’d like to try out.
 
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
