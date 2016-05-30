@@ -251,7 +251,7 @@ The key features of Status are as follows:
 - Sign and execute smart contracts from within chats.
 - Browse, store and group contacts (a contact being any user or entity a user chooses to interact with)
 
-<img src="http://content.screencast.com/users/carlbennetts/folders/Jing/media/22e306f6-dc5a-4fcb-91c4-921d2d284e8d/00000004.png" alt="alt text" width="363px" height="642px">
+<img src="http://content.screencast.com/users/carlbennetts/folders/Jing/media/22e306f6-dc5a-4fcb-91c4-921d2d284e8d/00000004.png" alt="alt text" width="219px" height="385px">
 
 
 **Discover**
