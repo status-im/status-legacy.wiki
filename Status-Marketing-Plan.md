@@ -42,13 +42,15 @@ In order to acquire active users at a low CPA, the following metrics should be m
 - Messages a user/DApp from Discover
 - Transfers Funds to a Wallet
 
-*Key Funnels**
+**Key Funnels**
 
 - First Open --> Keypair --> SMS Verification
 - SMS Verify --> Address Verification
 - Inactive User --> Re-Engagement via Notification Sequence
 
-**Acquisition Channels**
+**1.2** **Acquisition Channels**
+----------------------------
+
 - Facebook Ads
 - Google Ads
 - Mobile DSPs
