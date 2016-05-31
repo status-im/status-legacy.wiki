@@ -278,9 +278,14 @@ Screenshots:
 - [Discover Home, Tag Search](http://screencast.com/t/xdAJWyHn8hxl)
 - [User/DApp Profile](http://screencast.com/t/HMZ2hlg2ycFX)
 
+**Onboarding Process & Console**
+- When a user signs up, rather than a traditional on-boarding processes with slides, we will take this opportunity to educate the user on the additional features Status provides from within chats. Thus, when a user opens Status for the first time, they will be taken to the 'Chats List' which is populated by Status' *Console*, a Chatbot which provides instructions to create a profile and verify their identity using natural conversation.
+
+
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
 - Create a single, self-sovereign digital identify that can be used across all Ethereum-related DApps.
+- *Console* (above) will also be used for verifying a users address information.
 
 **P2P / Crypto Exchange (Default DApp)**
 - Transfer between Fiat and Cryptocurrency using the P2P exchange marketplace
@@ -307,7 +312,12 @@ Screenshots:
 
 - *“If you think you can have a meaningful conversation with a human, you’ll be able to have a meaningful conversation with an AI in 2029. But you’ll be able to have interesting conversations before that.”*- [Ray Kurzweil](http://www.wsj.com/articles/SB10001424127887324504704578412581386515510)
 
-============ OPEN QUESTIONS SECTION ===================
+- The name *Status* refers to a users ability to share their situation, circumstance or beliefs with the world using our application. This ties into the idea of having more meaningful conversations, discovering people and DApps around us. 
+
+In German, Status means state (we are a Berlin based Startup), signifying not just the 'state' of our users, but also the blockchain as a immutable ledger providing the current state of affairs. In English this is also a play on words - 'State-us', as we believe the future of Governance will be build on the Blockchain and digital States will emerge.
+
+
+### **2.3.4** **Open Questions Section**
 
 **1. Do you plan to develop the Admin feature of the app?**
 
