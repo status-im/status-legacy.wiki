@@ -245,6 +245,11 @@ The core functionality will be, and will always remain free. Status will, howeve
 
 The key features of Status are as follows:
 
+**Bottom Menu Items**
+- Chats
+- Discover
+- Contacts
+
 **Social Messaging and Payments**
 - Message friends and family, with encrypted messaging.
 - Group chats and messaging.
@@ -259,14 +264,19 @@ Screenshots:
 - [Sending Payments](http://screencast.com/t/bFTKtsVS8oge)
 - [Commands and Smart Contracts from Within Chats](http://screencast.com/t/3SCMXQe9jJm)
 
-
 **Discover**
 - Discover is a hash-tag based way of connecting with other members and autonomous entities within the community, through their Statuses.
 - Users can explore services offered by other members and autonomous entities.
 - Users can browse for new DApps they’d like to try out.
+- Status makes no distinction between users and DAPPs.
+- This feature has *some* similarities to browsing for apps in Google Play, but is not limited to DApps, but also users of the community offering their services.
+- If a user clicks on either a user/DApp profile (both have the same layout) they will see a page [like this](http://screencast.com/t/HMZ2hlg2ycFX), and by tapping 'message' the user/DApp will be added to their contacts, and chat list where they can interact with that user/DApp.
+- A user can [edit his Status](http://screencast.com/t/sDOhypy8gb) to include hashtags of services he might offer (example #exchange #usdtoeth) and this will be indexed in the Discover feature.
+- The list of DApps and Contacts in discover will be populated based on the DApps and Contacts that Users' friends interact with, so the results are based on the users social network.
 
 Screenshots:
 - [Discover Home, Tag Search](http://screencast.com/t/xdAJWyHn8hxl)
+- [User/DApp Profile](http://screencast.com/t/HMZ2hlg2ycFX)
 
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
@@ -280,6 +290,10 @@ Screenshots:
 **Wallet (Default DApp)**
 - Store currency in many different crytocurrencies safely and securely.
 - Send payments to family, friends, merchants and community-members in a number of currencies, free of charge, and completely borderless.
+
+**Other**
+- Users can have multiple profiles, and can switch between them from within the application. Users who want a second/third profile for certain activities may desire this feature for added privacy.
+- Screenshots of [Login Screen are available here](http://screencast.com/t/sfXi5xQcnnWQ)
 
 ### **2.3.2** **3rd-Party Dependencies**
 
@@ -295,19 +309,30 @@ Screenshots:
 
 ============ OPEN QUESTIONS SECTION ===================
 
-1. Do you plan to develop the Admin feature of the app?
+- 1. Do you plan to develop the Admin feature of the app?
 Simple examples:
 As an Admin you would like to change the wording in the app
 As an Admin you would like to see stats of the app usage (amount of launching during the day, average session duration, etc)
 More complex examples:
 As an Admin you would like to moderate the internal DApps (for example the fee of transactions) and the external DApps (to approve connection or disable the already connected DApp).
 
-2. Social Messaging and Payments: How does User search and find other Users?
+*We may introduce this feature at a later date, but when we launch, Admin/Developers have the exact same profile as a regular User. If a User adds their DApp URL when they sign up, this profile becomes a DApp. 
+
+A user could also add a DApp later (either as a separate profile, or by switching their existing). For example, a user who is offering exchange services in Discover, may choose to build a DApp and switch their User profile to a DApp profile to help automate his/her service.*
+
+- 2. Social Messaging and Payments: How does User search and find other Users?
 (it will be some general database or User's contact list will be based on contact list that is stored on the device? Or it will be managed by Ethereum? )
 
-3. Verify your identity once through our simple process. Could you please describe the process in general?
+*I added 'Discover' to "Key Functionalities" to explain how this will work. Contact list is stored on the device.*
 
-4. Please specify the types of Users if any (not developers)?
+- 3. Verify your identity once through our simple process. Could you please describe the process in general?
+
+- 4. Please specify the types of Users if any (not developers)?
+
 If any user type has sub-type, please, specify it also.
 For example, some regular User can be Seller as well as Buyer of currency.
 In terms of contracts, as I understood, there are 2 types - Customer and Contractor.
+
+*There are no User types with Status. You have an identifier (your profile), but what you then choose to use our Platform for is completely up to you. In your example - a user can be both a Customer, and a Contractor (or neither).
+
+For example, a user may install Status only for messaging their friends, but later realise they want to purchase currency (ETH), but later decide to sell currency too (ETH)*
