@@ -309,34 +309,34 @@ Screenshots:
 
 ============ OPEN QUESTIONS SECTION ===================
 
-- 1. Do you plan to develop the Admin feature of the app?
+**1. Do you plan to develop the Admin feature of the app?**
+
 Simple examples:
 As an Admin you would like to change the wording in the app
 As an Admin you would like to see stats of the app usage (amount of launching during the day, average session duration, etc)
 More complex examples:
 As an Admin you would like to moderate the internal DApps (for example the fee of transactions) and the external DApps (to approve connection or disable the already connected DApp).
 
-*We may introduce this feature at a later date, but when we launch, Admin/Developers have the exact same profile as a regular User. If a User adds their DApp URL when they sign up, this profile becomes a DApp. 
+*We may introduce this feature at a later date, but when we launch, Admin/Developers have the exact same profile as a regular User. If a User adds their DApp URL when they sign up, this profile becomes a DApp.*
 
-A user could also add a DApp later (either as a separate profile, or by switching their existing). For example, a user who is offering exchange services in Discover, may choose to build a DApp and switch their User profile to a DApp profile to help automate his/her service.*
+*A user could also add a DApp later (either as a separate profile, or by switching their existing). For example, a user who is offering exchange services in Discover, may choose to build a DApp and switch their User profile to a DApp profile to help automate his/her service.*
 
-- 2. Social Messaging and Payments: How does User search and find other Users?
+**2. Social Messaging and Payments: How does User search and find other Users?**
+
 (it will be some general database or User's contact list will be based on contact list that is stored on the device? Or it will be managed by Ethereum? )
 
 *I added 'Discover' to "Key Functionalities" to explain how this will work. Contact list is stored on the device.*
 
-- 3. Verify your identity once through our simple process. Could you please describe the process in general?
+**3. Verify your identity once through our simple process. Could you please describe the process in general?**
 
-- 4. Please specify the types of Users if any (not developers)?
+*I added 'Onboarding/Console' to "Key Functionalities" to explain this process.*
+
+**4. Please specify the types of Users if any (not developers)?**
 
 If any user type has sub-type, please, specify it also.
 For example, some regular User can be Seller as well as Buyer of currency.
 In terms of contracts, as I understood, there are 2 types - Customer and Contractor.
 
-*There are no User types with Status. You have an identifier (your profile), but what you then choose to use our Platform for is completely up to you. In your example - a user can be both a Customer, and a Contractor (or neither).
+*There are no User types with Status. You have an identifier (your profile), but what you then choose to use our Platform for is completely up to you. In your example - a user can be both a Customer, and a Contractor (or neither).*
 
-For example, a user may install Status only for messaging their friends, but later realise they want to purchase currency (ETH), but later decide to sell currency too (ETH)*
-
--   The description of the project is based on Product Owner
-    > answers/introduction and Project Manager/Business Analyst
-    > understanding of requirements.
+*For example, a user may install Status only for messaging their friends, but later realise they want to purchase currency (ETH), but later decide to sell currency too (ETH)*
