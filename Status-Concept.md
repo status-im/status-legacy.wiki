@@ -336,3 +336,7 @@ In terms of contracts, as I understood, there are 2 types - Customer and Contrac
 *There are no User types with Status. You have an identifier (your profile), but what you then choose to use our Platform for is completely up to you. In your example - a user can be both a Customer, and a Contractor (or neither).
 
 For example, a user may install Status only for messaging their friends, but later realise they want to purchase currency (ETH), but later decide to sell currency too (ETH)*
+
+-   The description of the project is based on Product Owner
+    > answers/introduction and Project Manager/Business Analyst
+    > understanding of requirements.
