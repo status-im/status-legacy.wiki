@@ -314,7 +314,7 @@ Screenshots:
 
 - The name *Status* refers to a users ability to share their situation, circumstance or beliefs with the world using our application. This ties into the idea of having more meaningful conversations, discovering people and DApps around us. 
 
-In German, Status means state (we are a Berlin based Startup), signifying not just the 'state' of our users, but also the blockchain as a immutable ledger providing the current state of affairs. In English this is also a play on words - 'State-us', as we believe the future of Governance will be build on the Blockchain and digital States will emerge.
+- In German, *Status* means state (we are a Berlin based Startup), signifying not just the 'state' of our users, but also the blockchain as a immutable ledger providing the current state of affairs. In English this is also a play on words - 'State-us', as we believe the future of Governance will be build on the Blockchain and digital States will emerge.
 
 
 ### **2.3.4** **Open Questions Section**
