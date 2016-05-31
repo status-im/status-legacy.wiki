@@ -279,13 +279,13 @@ Screenshots:
 - [User/DApp Profile](http://screencast.com/t/HMZ2hlg2ycFX)
 
 **Onboarding Process & Console**
-- When a user signs up, rather than a traditional on-boarding processes with slides, we will take this opportunity to educate the user on the additional features Status provides from within chats. Thus, when a user opens Status for the first time, they will be taken to the 'Chats List' which is populated by Status' *Console*, a Chatbot which provides instructions to create a profile and verify their identity using natural conversation.
-
+- When a user signs up, rather than a traditional on-boarding processes with slides, we will take this opportunity to educate the user on how chats work in Status. Thus, when a user opens Status for the first time, they will be taken to the 'Chats List' which is populated by Status' *Console*, a Chatbot which provides a walkthrough to create the users profile, and verify their identity using Natural Conversation. Please [watch the a mockup here](http://screencast.com/t/bJd1SFuBqAeB)
+- After a user confirms their password, and phone number, *Console* will ask the user if they want to confirm their address for KYC reasons, users enter their address into the chat, confirm it's the correct mailing address, and they will be sent a physical letter to the address specified containing a PIN code which they can re-enter into that chat when it arrives.
 
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
 - Create a single, self-sovereign digital identify that can be used across all Ethereum-related DApps.
-- *Console* (above) will also be used for verifying a users address information.
+- *Console* (above) will also be used for verifying a users address information and phone number.
 
 **P2P / Crypto Exchange (Default DApp)**
 - Transfer between Fiat and Cryptocurrency using the P2P exchange marketplace
@@ -298,7 +298,7 @@ Screenshots:
 
 **Other**
 - Users can have multiple profiles, and can switch between them from within the application. Users who want a second/third profile for certain activities may desire this feature for added privacy.
-- Screenshots of [Login Screen are available here](http://screencast.com/t/sfXi5xQcnnWQ)
+- Screenshots of [Login Screen are available here](http://screencast.com/t/sfXi5xQcnnWQ).
 
 ### **2.3.2** **3rd-Party Dependencies**
 
@@ -316,6 +316,7 @@ Screenshots:
 
 - In German, *Status* means state (we are a Berlin based Startup), signifying not just the 'state' of our users, but also the blockchain as a immutable ledger providing the current state of affairs. In English this is also a play on words - 'State-us', as we believe the future of Governance will be build on the Blockchain and digital States will emerge.
 
+- *Console* could potentially be renamed to something more fitting for our marketing message.
 
 ### **2.3.4** **Open Questions Section**
 
