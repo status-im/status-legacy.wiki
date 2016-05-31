@@ -11,12 +11,12 @@ This document is intended as a follow up of the [Status Concept, from 2.2.2 to 2
 
 In order to acquire active users at a low CPA, the following metrics should be measured, and segment-able by acquisition channel.
 
-*High Level*
-- DAU
-- MAU
+**High Level**
+- DAU/MAU *(daily/monthly active users)*
+- LDAU/LMAU *(loyal daily monthly active users)*
 - Total Installs
 
-*Acquisition Metrics*
+**Acquisition Metrics**
 
 - Cost per install
 - Cost per loyal user (3 app opens)
@@ -24,22 +24,31 @@ In order to acquire active users at a low CPA, the following metrics should be m
 - Cost per address and phone verified user
 - Cost per active user (after 30 days)
 
-*Optimization*
+**Optimization**
 
 - Drop off
 - Session length
 - Session interval
-- Retention rate: 1, 7, 30 days
+- Retention rate: 1, 7, 30 day, and rolling
 - Exit events *(to observe where drop-off occurs)*
-- Push notification entry *(catch the winning notifications)*
+- Push notification entry *(to catch the winning notifications)*
+- Most used features
+- App Store analytics *(reviewing ratings and reviews)*
 
-*Conversions*
-- Message a user/DApp from Discover
-- Adds a DApp
-- Transfers funds to a Wallet
+**Conversions (User Actions)**
+- Double optin via Email *(pre-launch)*
+- Confirms Phone
+- Confirms Phone & Address
+- Messages a user/DApp from Discover
+- Transfers Funds to a Wallet
 
-*Key Funnels*
+*Key Funnels**
 
-- Open --> Keypair --> SMS Verification
+- First Open --> Keypair --> SMS Verification
 - SMS Verify --> Address Verification
-- Inactive User --> Re-Engagement Notification Sequence
+- Inactive User --> Re-Engagement via Notification Sequence
+
+**Acquisition Channels**
+- Facebook Ads
+- Google Ads
+- Mobile DSPs
