@@ -280,12 +280,12 @@ Screenshots:
 
 **Onboarding Process & Console**
 - When a user signs up, rather than a traditional on-boarding processes with slides, we will take this opportunity to educate the user on how chats work in Status. Thus, when a user opens Status for the first time, they will be taken to the 'Chats List' which is populated by Status' *Console*, a Chatbot which provides a walkthrough to create the users profile, and verify their identity using Natural Conversation. Please [watch the mockup video here](http://screencast.com/t/bJd1SFuBqAeB).
-- After a user confirms their password, and phone number, *Console* will ask the user if they want to confirm their address for KYC reasons, users enter their address into the chat, confirm it's the correct mailing address, and they will be sent a physical letter to the address specified containing a PIN code which they can re-enter into that chat when it arrives.
+- After a user confirms their password, and phone number, *Console* will ask the user if they want to confirm their address for KYC reasons, users enter their address into the chat, confirm it's the correct mailing address, and they will be sent a physical letter to the address specified containing a PIN code in the coming days. When it arrives, the user has to re-open the application and enter their PIN code into the Console chat. This letter will also contain a backup of their password.
 
 **KYC / Identity**
 - Verify your identity once through our simple process, and no longer be plagued with doing this every time you use a new financial related DApp.
 - Create a single, self-sovereign digital identify that can be used across all Ethereum-related DApps.
-- *Console* (above) will also be used for verifying a users address information and phone number.
+- *Console* (above) will also be used for verifying a users address information and phone number which will serve as the basis for their Identity.
 
 **P2P / Crypto Exchange (Default DApp)**
 - This will be handled through the 'Discover'feature.
@@ -329,9 +329,9 @@ As an Admin you would like to see stats of the app usage (amount of launching du
 More complex examples:
 As an Admin you would like to moderate the internal DApps (for example the fee of transactions) and the external DApps (to approve connection or disable the already connected DApp).
 
-*We may introduce this feature at a later date, but when we launch, Admin/Developers have the exact same profile as a regular User. If a User adds their DApp URL when they sign up, this profile becomes a DApp.*
+*We may introduce this feature at a later date, but when we launch, Admin/Developers have the exact same profile as a regular User. If a User adds their DApp URL when they sign up, this profile becomes a DApp. Console can ask this during the onboarding for example 'Are you a DApp developer and want to list your DApp with Status?'*
 
-*A user could also add a DApp later (either as a separate profile, or by switching their existing). For example, a user who is offering exchange services in Discover, may choose to build a DApp and switch their User profile to a DApp profile to help automate his/her service.*
+*A user could also add a DApp later (either as a separate profile, or by switching their existing profile to be a DApp). For example, a user who is offering exchange services in Discover, may choose to build a DApp and switch their User profile to a DApp profile to help automate his/her service.*
 
 **2. Social Messaging and Payments: How does User search and find other Users?**
 
@@ -341,7 +341,7 @@ As an Admin you would like to moderate the internal DApps (for example the fee o
 
 **3. Verify your identity once through our simple process. Could you please describe the process in general?**
 
-*I added 'Onboarding/Console' to "Key Functionalities" to explain this process.*
+*I added 'Onboarding/Console' and updated 'KYC' to "Key Functionalities" to explain this process.*
 
 **4. Please specify the types of Users if any (not developers)?**
 
