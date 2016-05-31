@@ -11,6 +11,9 @@ platform.
 
 This document begins by describing the high level objectives of the Ethereum project, and the ideology of the blockchain community at large. A more practical look at Status in it’s first iteration begins at 2.2.1.
 
+This document is for internal use only, and is intended as a resource to help define the marketing messaging Status will employ.
+
+
 **1.2** **Intended Audience**
 -----------------------------
 
