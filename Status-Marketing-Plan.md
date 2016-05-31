@@ -27,7 +27,7 @@ In order to acquire active users at a low CPA, the following metrics should be m
 
 
 - Drop off
-⋅⋅*
+⋅⋅* Test
 - Session length
 - Session interval
 - Retention rate
