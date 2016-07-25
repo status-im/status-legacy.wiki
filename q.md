@@ -17,3 +17,7 @@ Accounts list:
 1. Maybe it will be better to show phone number or give the option to add a name to the account because it hard to see the difference between accounts now.
 
 <img width="200" src="http://i66.tinypic.com/ivlflv.png" />
+
+Chats:
+
+1. Should drawer be available in chats?
