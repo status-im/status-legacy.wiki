@@ -10,6 +10,8 @@ set phone number. Is it fine?
 
 4. Validation of the password, can it be empty?
 
+5. Should text input be multiline when a message can not fit into it?
+
 Accounts list:
 
 1. Maybe it will be better to show phone number or give the option to add a name to the account because it hard to see the difference between accounts now.
