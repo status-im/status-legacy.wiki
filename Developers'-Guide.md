@@ -67,9 +67,48 @@ Please run `lein eastwood` and `lein kibit` before contributing.
 
 ### Branch naming
 
-TODO
+Branch format must be under `CATEGORY/PLAIN-TEXT-#ISSUE_NUMBER` acceptable branches are;
+
+`feature/discover` or `bug/broken-form-#113`
+
+The following categories are;
+- `feature/` for implementation of features
+- `bug/` for fixing bugs
+- `experiment/` for non-features
+- `wip/` for longer lived branches
+- `junk/` for irrelevant/soon-to-be-deleted branches
 
 #### Pull Requests
 
 Pull Requests should by default commit on the `master` branch. The `master` branch is used for history, tags for releases. Each Pull Request must be rebased against `master` and squashed into a single commit, prefixed with the root namespace(s) under `status-im` that they modify. e.g.
 > "contacts, ios: add contact stylistic changes"
+
+
+#### Walkthrough
+
+Start by first pulling down `master`
+
+    $ git checkout master
+    $ git fetch origin
+    $ git merge master
+
+Then isolate the bug/feature work you will do into a branch;
+
+    $ git checkout -b bug/missing-contact-#116
+
+Keep your branch fresh against master
+
+    $ git fetch origin
+    $ git rebase origin/master
+
+If multiple people are working on the same feature branch don't forget to also
+
+    $ git rebase origin bug/missing-contact-#116
+
+When you are reading to make your pull request;
+
+    $ git push bug/missing-contact-#116
+
+After PR has been reviewed do a final cleanup and squash your commit
+
+    $ git rebase -i origin/master
