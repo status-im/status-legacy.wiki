@@ -74,6 +74,7 @@ Branch format must be under `CATEGORY/PLAIN-TEXT-#ISSUE_NUMBER` acceptable branc
 The following categories are;
 - `feature/` for implementation of features
 - `bug/` for fixing bugs
+- `tests/` for unit/UI tests
 - `experiment/` for non-features
 - `wip/` for longer lived branches
 - `junk/` for irrelevant/soon-to-be-deleted branches
