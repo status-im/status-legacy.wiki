@@ -44,3 +44,32 @@ This guide is written with OS X in mind.
 
     # to bypass on boarding run the following in figwheel;
     # (re-frame.core/dispatch [:set-signed-up true])
+
+### Contributing
+
+Please make sure your contributions adhere to our coding guidelines:
+
+ * Code must be idiomatic Clojure, please refer to the [style guidelines](https://github.com/bbatsov/clojure-style-guide) (i.e. use [lein eastwood
+](https://github.com/jonase/eastwood) & [lein kibit](https://github.com/jonase/kibit)).
+ * Code must be documented.
+ * Pull requests need to be based on and opened against the `develop` branch.
+ * Commit messages should be prefixed with the root namespace(s) under `status-im` that they modify.
+   * e.g. "contacts, ios: add contact stylistic changes"
+
+####  Issues
+Only Github is used to track issues. (Please include the commit and branch when reporting an issue.)
+
+[Overv.io](https://overv.io/~/status/) is used to overview issues in multiple repositories.
+
+#### Code formatting
+
+Please run `lein eastwood` and `lein kibit` before contributing.
+
+### Branch naming
+
+TODO
+
+#### Pull Requests
+
+Pull Requests should by default commit on the `master` branch. The `master` branch is used for history, tags for releases. Each Pull Request must be rebased against `master` and squashed into a single commit, prefixed with the root namespace(s) under `status-im` that they modify. e.g.
+> "contacts, ios: add contact stylistic changes"
