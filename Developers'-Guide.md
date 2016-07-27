@@ -78,7 +78,7 @@ The following categories are;
 - `wip/` for longer lived branches
 - `junk/` for irrelevant/soon-to-be-deleted branches
 
-## Pull Requests
+### Pull Requests
 
 Pull Requests should by default commit on the `master` branch. The `master` branch is used for history, tags for releases. Each Pull Request must be rebased against `master` and squashed into a single commit, prefixed with the root namespace(s) under `status-im` that they modify. e.g.
 > "contacts, ios: add contact stylistic changes"
@@ -112,3 +112,7 @@ When you are reading to make your pull request;
 After PR has been reviewed do a final cleanup and squash your commit
 
     $ git rebase -i origin/master
+
+## Repository Overview
+
+TODO
