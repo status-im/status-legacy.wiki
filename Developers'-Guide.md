@@ -45,7 +45,7 @@ This guide is written with OS X in mind.
     # to bypass on boarding run the following in figwheel;
     # (re-frame.core/dispatch [:set-signed-up true])
 
-### Contributing
+## Contributing
 
 Please make sure your contributions adhere to our coding guidelines:
 
@@ -56,12 +56,12 @@ Please make sure your contributions adhere to our coding guidelines:
  * Commit messages should be prefixed with the root namespace(s) under `status-im` that they modify.
    * e.g. "contacts, ios: add contact stylistic changes"
 
-####  Issues
+###  Issues
 Only Github is used to track issues. (Please include the commit and branch when reporting an issue.)
 
 [Overv.io](https://overv.io/~/status/) is used to overview issues in multiple repositories.
 
-#### Code formatting
+### Code formatting
 
 Please run `lein eastwood` and `lein kibit` before contributing.
 
@@ -78,13 +78,13 @@ The following categories are;
 - `wip/` for longer lived branches
 - `junk/` for irrelevant/soon-to-be-deleted branches
 
-#### Pull Requests
+## Pull Requests
 
 Pull Requests should by default commit on the `master` branch. The `master` branch is used for history, tags for releases. Each Pull Request must be rebased against `master` and squashed into a single commit, prefixed with the root namespace(s) under `status-im` that they modify. e.g.
 > "contacts, ios: add contact stylistic changes"
 
 
-#### Walkthrough
+### Walkthrough
 
 Start by first pulling down `master`
 
