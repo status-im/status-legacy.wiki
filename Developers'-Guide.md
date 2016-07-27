@@ -52,7 +52,7 @@ Please make sure your contributions adhere to our coding guidelines:
  * Code must be idiomatic Clojure, please refer to the [style guidelines](https://github.com/bbatsov/clojure-style-guide) (i.e. use [lein eastwood
 ](https://github.com/jonase/eastwood) & [lein kibit](https://github.com/jonase/kibit)).
  * Code must be documented.
- * Pull requests need to be based on and opened against the `develop` branch.
+ * Pull requests need to be based on and opened against the `master` branch.
  * Commit messages should be prefixed with the root namespace(s) under `status-im` that they modify.
    * e.g. "contacts, ios: add contact stylistic changes"
 
