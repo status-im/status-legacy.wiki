@@ -40,7 +40,9 @@ This guide is written with OS X in mind.
     $ react-native run-android
 
     # for ios
-    $ react-native run-ios
+    # $ react-native run-ios <- broken
+    $ re-natal xcode
+    # press run
 
     # to bypass on boarding run the following in figwheel;
     # (re-frame.core/dispatch [:set-signed-up true])
