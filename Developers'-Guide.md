@@ -115,4 +115,13 @@ After PR has been reviewed do a final cleanup and squash your commit
 
 ## Repository Overview
 
-TODO
+The Status application is divided into 6 core repositories;
+
+- [status-react](https://github.com/status-im/status-react) - our main react native application writtein in Clojurescript, Java & Objective C
+
+- [go-ethereum](https://github.com/status-im/go-ethereum) - our branch of `go-ethereum` which contains our custom modifications in `go-ethereum/status-develop`
+
+- [status-go](https://github.com/status-im/status-go) - represents our binding to the `go-ethereum` lib and exposes methods to `status-react` to Java / Objective C.
+- [status-lib](https://github.com/status-im/status-lib) - implements our application protocols
+- [react-native-status](https://github.com/status-im/react-native-status) - ???
+- [status-server](https://github.com/status-im/status-server) - is our intermediary server primarily used for contact discovery.
