@@ -1,1 +1,46 @@
-# TODO
+# Developers' guide
+This document is the entry point for developers of Status. This guide is for anyone who is interested in building, developing, debugging or submitting a bug report, pull request or contributing to Status with code.
+
+This guide is written with OS X in mind.
+
+## Build and Test
+
+### Requirements
+- [Homebrew](http://brew.sh/) `brew update` (optional, for OS X)
+- [Node & NPM](https://nodejs.org/en/) `brew install node watchman`
+- [Lein](http://leiningen.org) `brew install leiningen`
+- [react-native](https://facebook.github.io/react-native/docs/getting-started.html) `npm install -g react-native react-native-cli`
+- [re-natal](https://github.com/drapanjanas/re-natal) `npm install -g re-natal`
+- [Latest JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) `brew cask install java`
+- Android SDK [Mac] `brew install android-sdk` or [Windows/Linux](https://developer.android.com/sdk/installing/index.html)
+- [Genymotion](https://www.genymotion.com) (optional, you may use an Android Virtual Device or real device)
+- [Setup Android Development Environment / Simulator](https://facebook.github.io/react-native/docs/android-setup.html)
+
+
+### Building Status
+
+    $ git clone git@github.com:status-im/status-react.git -b master && cd status-react
+
+    $ lein voom build-deps && re-natal deps
+    $ re-natal use-android-device <device> # (genymotion, real or avd)
+
+    $ re-natal use-figwheel
+
+    # new tab, run figwheel REPL
+    $ lein figwheel android ios
+
+    # new tab, run react native packager
+    $ react-native start
+
+    # new tab, enable communication to react-native and figwheel
+
+    # for android
+    $ adb reverse tcp:8081 tcp:8081
+    $ adb reverse tcp:3449 tcp:3449
+    $ react-native run-android
+
+    # for ios
+    $ react-native run-ios
+
+    # to bypass on boarding run the following in figwheel;
+    # (re-frame.core/dispatch [:set-signed-up true])
