@@ -23,3 +23,5 @@ Below it the statuses are listed by most recent.
 
 On tapping one of these messages a chat session is attempted with that user.
 
+Each user should cache no more than 1000 statuses
+
