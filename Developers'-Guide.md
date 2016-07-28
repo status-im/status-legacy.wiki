@@ -21,12 +21,12 @@ This guide is written with OS X in mind.
 
     $ git clone git@github.com:status-im/status-react.git -b master && cd status-react
 
-    $ lein voom build-deps && re-natal deps
-    $ re-natal use-android-device <device> # (genymotion, real or avd)
+    $ lein voom build-deps && npm install && ./re-natal deps
+    $ ./re-natal use-android-device <device> # (genymotion, real or avd)
 
     # please, make sure you have the newest version of re-natal installed 
     # before running this command or run $ npm install -g re-natal
-    $ re-natal use-figwheel
+    $ ./re-natal use-figwheel
 
     # new tab, run figwheel REPL
     $ lein figwheel android ios
@@ -42,7 +42,7 @@ This guide is written with OS X in mind.
     $ react-native run-android
 
     # for ios
-    $ re-natal xcode
+    $ ./re-natal xcode
     # press run
 
     # to bypass on boarding run the following in figwheel;
