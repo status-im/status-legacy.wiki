@@ -22,6 +22,8 @@ This guide is written with OS X in mind.
 
     $ lein voom build-deps && npm install && ./re-natal deps
     $ ./re-natal use-android-device <device> # (genymotion, real or avd)
+    # or
+    $ ./re-natal use-ios-device <device> # (simulator or real)
 
     $ ./re-natal use-figwheel
 
