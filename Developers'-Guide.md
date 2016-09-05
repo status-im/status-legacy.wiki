@@ -18,7 +18,7 @@ This guide is written with OS X in mind.
 
 ### Building Status
 
-    $ git clone git@github.com:status-im/status-react.git -b master && cd status-react
+    $ git clone git@github.com:status-im/status-react.git -b develop && cd status-react
 
     $ lein voom build-deps && npm install && ./re-natal deps
     $ ./re-natal use-android-device <device> # (genymotion, real or avd)
