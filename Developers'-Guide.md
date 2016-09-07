@@ -14,7 +14,7 @@ This guide is written with OS X in mind.
 - Android SDK [Mac] `brew install android-sdk` or [Windows/Linux](https://developer.android.com/sdk/installing/index.html)
 - [Genymotion](https://www.genymotion.com) (optional, you may use an Android Virtual Device or real device)
 - [Setup Android Development Environment / Simulator](https://facebook.github.io/react-native/docs/android-setup.html)
-
+- GIT over SSH, please add public key to Github
 
 ### Building Status
 
