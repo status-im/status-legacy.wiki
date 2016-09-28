@@ -15,6 +15,7 @@ This guide is written with OS X in mind.
 - [Genymotion](https://www.genymotion.com) (optional, you may use an Android Virtual Device or real device)
 - [Setup Android Development Environment / Simulator](https://facebook.github.io/react-native/docs/android-setup.html)
 - GIT over SSH, please add public key to Github
+- [Maven](https://maven.apache.org/install.html)
 
 ### Building Status
 
@@ -41,7 +42,7 @@ This guide is written with OS X in mind.
     $ react-native run-android
 
     # for ios
-    $ cd ios && mvn dependency:unpack && cd ..
+    $ mvn -f modules/react-native-status/ios/RCTStatus dependency:unpack
     $ ./re-natal xcode
     # press run
 
