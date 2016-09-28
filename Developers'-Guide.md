@@ -41,6 +41,7 @@ This guide is written with OS X in mind.
     $ react-native run-android
 
     # for ios
+    $ cd ios && mvn dependency:unpack && cd ..
     $ ./re-natal xcode
     # press run
 
