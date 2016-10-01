@@ -43,8 +43,7 @@ This guide is written with OS X in mind.
 
     # for ios
     $ mvn -f modules/react-native-status/ios/RCTStatus dependency:unpack
-    $ ./re-natal xcode
-    # press run
+    $ react-native run-ios
 
     # to bypass on boarding run the following in figwheel;
     # (re-frame.core/dispatch [:set-signed-up true])
