@@ -29,7 +29,7 @@ This guide is written with OS X in mind.
     $ ./re-natal use-figwheel
 
     # new tab, run figwheel REPL
-    $ lein figwheel android ios
+    $ BUILD_IDS="ios,android" lein repl
 
     # new tab, run react native packager
     $ react-native start
