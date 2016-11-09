@@ -8,7 +8,7 @@ A status is private and not shared with anyone except their immediate contacts, 
 
 The Discover application protocol is built ontop of Whisper, possibly utilising our messaging protocol and is implemented in [status-im/status-lib](https://github.com/status-im/status-lib/tree/master/src/cljs/status_im/protocol)
 
-On a periodic basis (yet to be determined, possibly when user is first seen online after X amount of hours) a user will request a 100-500 statuses from each of their contacts. Whisper penalizes larger payloads so we may have to chunk this. `140chars × 4bytes (utf-8) × 100 contacts = 54kb`
+Periodically the client should request from it's contacts, a package of statuses that is an aggregate compilation of discoverable statuses (created using the specifications below), this package should contain no more than 100-500 statuses and the period in which the client requests the package is after when the user is back online and/or after waiting X hours has elapsed. Whisper penalizes larger payloads so we may have to chunk this. `140chars × 4bytes (utf-8) × 100 contacts = 54kb`
 
 The 100 contacts the user decides to return is weighted by;
 - the newest available information (latest status from that user),
