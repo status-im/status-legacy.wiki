@@ -17,7 +17,14 @@ This guide is written with OS X in mind.
 - GIT over SSH, please add public key to Github
 - [Maven](https://maven.apache.org/install.html)
 
-### Building Status
+### Building Status for Release
+    $ git clone git@github.com:status-im/status-react.git -b master && cd status-react
+    $ lein deps && npm install && ./re-natal deps
+    $ lein prod-build
+    $ react-native run-android --variant=release
+    # for iOS, build in Xcode
+
+### Building Status for Development
 
     $ git clone git@github.com:status-im/status-react.git -b develop && cd status-react
 
