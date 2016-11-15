@@ -17,18 +17,22 @@ This guide is written with OS X in mind.
 - GIT over SSH, please add public key to Github
 - [Maven](https://maven.apache.org/install.html)
 
-### Building Status for Release
+### Dependencies & Setup
     $ git clone git@github.com:status-im/status-react.git -b master && cd status-react
+    # or 
+    $ git clone git@github.com:status-im/status-react.git -b develop && cd status-react
+
     $ lein deps && npm install && ./re-natal deps
+    $ mvn -f modules/react-native-status/ios/RCTStatus dependency:unpack
+    $ cd ios && pod install
+
+### Building Status for Release
     $ lein prod-build
     $ react-native run-android --variant=release
     # for iOS, build in Xcode
 
 ### Building Status for Development
 
-    $ git clone git@github.com:status-im/status-react.git -b develop && cd status-react
-
-    $ lein deps && npm install && ./re-natal deps
     $ ./re-natal use-android-device <device> # (genymotion, real or avd)
     # or
     $ ./re-natal use-ios-device <device> # (simulator or real)
@@ -42,14 +46,12 @@ This guide is written with OS X in mind.
     $ react-native start
 
     # new tab, enable communication to react-native and figwheel
-
     # for android
     $ adb reverse tcp:8081 tcp:8081
     $ adb reverse tcp:3449 tcp:3449
     $ react-native run-android
 
     # for ios
-    $ mvn -f modules/react-native-status/ios/RCTStatus dependency:unpack
     $ react-native run-ios
 
 ## Contributing
