@@ -24,7 +24,7 @@ This guide is written with OS X in mind.
 
     $ lein deps && npm install && ./re-natal deps
     $ mvn -f modules/react-native-status/ios/RCTStatus dependency:unpack
-    $ cd ios && pod install
+    $ cd ios && pod install && cd ..
 
 ### Building Status for Release
     $ lein prod-build
