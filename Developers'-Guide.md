@@ -54,6 +54,11 @@ This guide is written with OS X in mind.
     # for ios
     $ react-native run-ios
 
+## Access Geth on Device
+
+    adb forward tcp:8545 tcp:8545
+    build/bin/geth attach http://localhost:8545
+
 ## Contributing
 
 Please make sure your contributions adhere to our coding guidelines:
