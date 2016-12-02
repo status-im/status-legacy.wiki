@@ -28,8 +28,8 @@ This guide is written with OS X in mind.
     $ cd ios && pod install && cd ..
 
 ### Building Status for Release
-    $ lein prod-build
     # fill in store file properties in android/gradle.properties
+    $ lein prod-build
     $ react-native run-android --variant=release
     # for iOS, build in Xcode
 
