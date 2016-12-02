@@ -29,6 +29,7 @@ This guide is written with OS X in mind.
 
 ### Building Status for Release
     $ lein prod-build
+    # fill in store file properties in android/gradle.properties
     $ react-native run-android --variant=release
     # for iOS, build in Xcode
 
