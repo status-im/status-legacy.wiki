@@ -9,8 +9,6 @@
 
 DApps are namespaced with @dappname!command, which can be useful if same commands used by multiple bots are available, alternatively these can be used for commands when bot is not actually in the chat, ie @wallet!send
 
-# Status Chat API (Draft v0.9.0)
-
 ## Custom Keyboards
 
 Parameters use custom keyboards (instead of types, we adapt our types to be keyboards themselves?)  
