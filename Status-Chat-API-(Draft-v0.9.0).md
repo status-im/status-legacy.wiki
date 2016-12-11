@@ -16,13 +16,13 @@ Parameters use custom keyboards (instead of types, we adapt our types to be keyb
 Make our emoji/sticker market with this, otherwise accessible through commands
 ie !init command with param that opens up a config
 
-# Messages
+## Messages
 
 - subscription to message feed
 - api for sending messages, and setting things like "typing"
 - not available in group
 
-# Privacy
+## Privacy
 
 - by default does not receive all messages in group chat
 - only commands and in 1-to-1
