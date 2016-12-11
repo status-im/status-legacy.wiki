@@ -1,7 +1,7 @@
 ## Commands
 
-!init (hidden)
-	- if it exists run on open chat session, only in 1-to-1 chats.
+!init (hidden)  
+	- if it exists run on open chat session, only in 1-to-1 chats.  
 !help  
 !settings
 
