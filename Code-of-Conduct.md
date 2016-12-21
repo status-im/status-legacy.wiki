@@ -1,5 +1,3 @@
-# Status Code of Conduct
-
 ## Community
 
 Status is about showing humanity to one another: the word itself captures the spirit of being human.
