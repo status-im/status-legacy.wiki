@@ -1,3 +1,6 @@
+
+original doc [https://gist.github.com/jeluard/8382f764f8d0003fe1b5d6e43dcf1af3](https://gist.github.com/jeluard/8382f764f8d0003fe1b5d6e43dcf1af3)
+
 ## Bots
 
 > * Access contact list of user you are friends with 
