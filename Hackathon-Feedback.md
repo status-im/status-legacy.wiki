@@ -42,7 +42,7 @@ Allow to generate QR's and show them in messages?
 
 > * Add custom components in `sendMessage` / more formatting
 
-What exactly custom components? 
+Which ones exactly custom components? 
 
 > * Add Token like button support
 
