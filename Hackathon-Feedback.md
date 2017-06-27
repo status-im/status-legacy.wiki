@@ -41,6 +41,7 @@ What exactly does this mean?
 Allow to generate QR's and show them in messages? 
 
 > * Add custom components in `sendMessage` / more formatting
+
 What exactly custom components? 
 
 > * Add Token like button support
