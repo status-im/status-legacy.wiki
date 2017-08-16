@@ -1,3 +1,5 @@
+### All modules
+
 1. [react-native-status](https://github.com/status-im/status-react/tree/develop/modules/react-native-status)
 2. [react-native-webview-bridge](https://github.com/status-im/react-native-webview-bridge)
 3. [nfc-react-native](https://github.com/status-im/nfc-react-native) (android only) 
@@ -20,7 +22,7 @@
 20. [realm](https://github.com/realm/realm-js)
 21. [react-native-config](https://github.com/luggit/react-native-config)
 
-the most important modules:
+### most important modules:
 1) react-native-status
 2) react-native-webview-bridge
 3) realm
