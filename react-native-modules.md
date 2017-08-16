@@ -4,7 +4,7 @@
 3. [realm](https://github.com/realm/realm-js)
 4. [react-native-i18n](https://github.com/AlexanderZaytsev/react-native-i18n)
 
-### Module dependencies with Nntive code
+### Module dependencies with Native code
 
 5. [react-native-randombytes](https://github.com/mvayngrib/react-native-randombytes)
 6. [react-native-dialogs](https://github.com/aakashns/react-native-dialogs)
