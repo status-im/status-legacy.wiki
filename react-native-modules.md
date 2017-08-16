@@ -1,4 +1,10 @@
-### All modules
+### Critical Modules for porting scope:
+1. [react-native-status](https://github.com/status-im/status-react/tree/develop/modules/react-native-status)
+2. [react-native-webview-bridge](https://github.com/status-im/react-native-webview-bridge)
+3. [realm](https://github.com/realm/realm-js)
+4. [react-native-i18n](https://github.com/AlexanderZaytsev/react-native-i18n)
+
+### All module dependencies with Native code
 
 1. [react-native-status](https://github.com/status-im/status-react/tree/develop/modules/react-native-status)
 2. [react-native-webview-bridge](https://github.com/status-im/react-native-webview-bridge)
@@ -21,9 +27,3 @@
 19. [reactnativemapboxgl](https://github.com/mapbox/react-native-mapbox-gl)
 20. [realm](https://github.com/realm/realm-js)
 21. [react-native-config](https://github.com/luggit/react-native-config)
-
-### most important modules:
-1) react-native-status
-2) react-native-webview-bridge
-3) realm
-4) react-native-i18n
