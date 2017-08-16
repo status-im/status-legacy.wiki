@@ -17,3 +17,4 @@
 17. react-native-randombytes https://github.com/mvayngrib/react-native-randombytes
 18. reactnativemapboxgl https://github.com/mapbox/react-native-mapbox-gl
 19. realm https://github.com/realm/realm-js
+20. react-native-config https://github.com/luggit/react-native-config
