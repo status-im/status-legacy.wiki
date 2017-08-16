@@ -1,4 +1,3 @@
-[a](b)
 1. [react-native-webview-bridge](https://github.com/status-im/react-native-webview-bridge)
 2. [nfc-react-native](https://github.com/status-im/nfc-react-native) (android only) 
 3. [instabug-reactnative](https://github.com/Instabug/instabug-reactnative) (instabug doesn’t support windows) 
