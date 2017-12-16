@@ -1,1 +1,1 @@
-We've moved wiki to https://wiki.status.im/contributing/development/building-status/
+We've moved wiki to https://wiki.status.im/Building_Status
